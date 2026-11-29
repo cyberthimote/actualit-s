@@ -1,0 +1,335 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "La France et sept autres pays appellent à des élections en Palestine début 2027",
+   "resume": "Huit pays, dont la France, ont demandé samedi à l'Autorité palestinienne d'organiser des élections législatives et présidentielle \"au premier trimestre 2027\". Ces élections devaient se tenir ce samedi, mais elles ont été reportées d'un an par le président palestinien, Mahmoud Abbas.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
+     "date": "2026-11-28T18:04+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+     "url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-11-28T18:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+     "url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-28T18:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "La France et sept autres pays appellent à des élections en Palestine début 2027",
+     "url": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas",
+     "date": "2026-11-28T20:19+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "France",
+   "titre": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
+   "resume": "Le parti d'extrême droite AfD est arrivé largement en tête des élections régionales début septembre en Saxe-Anhalt, mais il lui a manqué trois sièges pour obtenir la majorité absolue au parlement, où le parti de gauche radicale BSW dispose de cinq élus.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l’AfD",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd_6816119_3210.html",
+     "date": "2026-11-28T15:05+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-11-28T17:50+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Allemagne, la gauche radicale du BSW se propose de collaborer avec l'AfD",
+     "url": "https://www.france24.com/fr/europe/20261128-allemagne-gauche-radicale-bsw-accepte-collaboration-alternative-fur-deutchland-afd-saxe-anhalt-extreme-droite",
+     "date": "2026-11-28T16:52+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations",
+   "resume": "M. Eisenkot est chargé de former un gouvernement à la suite des législatives de la fin d’octobre, qui n’ont dégagé aucune majorité absolue, ni pour son camp ni pour celui du premier ministre sortant.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
+     "date": "2026-11-28T17:21+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
+     "date": "2026-11-28T20:51+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Après une concession surprise de Nétanyahou, Eisenkot accepte une rencontre pour d’ultimes négociations",
+     "url": "https://www.courrierinternational.com/article/israel-apres-une-concession-surprise-de-netanyahou-eisenkot-accepte-une-rencontre-pour-d-ultimes-negociations_291162",
+     "date": "2026-11-29T04:59+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
+   "resume": "« Le modèle espagnol sous pression » (3/3). Fragilisé par les scandales politico-judiciaires, le premier ministre socialiste espagnol, à la tête de l’Etat depuis 2018, joue dimanche son va-tout, face à la droite et à l’extrême droite, impatientes de provoquer sa chute.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
+     "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
+     "date": "2026-11-28T15:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "REPORTAGE. \"Les immigrés sont instrumentalisés par les politiques\" : en Espagne, le modèle d'immigration défendu par Pedro Sanchez au cœur de la campagne des législatives",
+     "url": "https://www.franceinfo.fr/monde/espagne/reportage-les-immigres-sont-instrumentalises-par-les-politiques-en-espagne-le-modele-d-immigration-defendu-par-pedro-sanchez-au-c-ur-de-la-campagne-des-legislatives_8303004.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-28T05:57+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Législatives en Espagne : et si Pedro Sánchez concrétisait sa “prophétie de la remontada” ?",
+     "url": "https://www.courrierinternational.com/article/analyse-legislatives-en-espagne-et-si-pedro-sanchez-concretisait-sa-prophetie-de-la-remontada_289941",
+     "date": "2026-11-28T13:10+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Manifestations partout en France contre les violences faites aux femmes",
+   "resume": "Comme chaque année, le samedi qui suit la Journée internationale de lutte contre les violences faites aux femmes est un jour de mobilisation en France. À Paris, les organisations féministes vont défiler dans deux cortèges différents. L'une des manifestations partira de la place de la République, à l'appel du collectif #NousToutes, l'autre du Panthéon, à l'appel de la coordination \"Grève féministe\". Notre envoyé spéci",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Manifestations contre les violences faites aux femmes : à Paris, plusieurs milliers de personnes défilent dans deux cortèges distincts",
+     "url": "https://www.lemonde.fr/societe/article/2026/11/28/manifestations-contre-les-violences-faites-aux-femmes-des-corteges-s-elancent-dans-plusieurs-villes-deux-defiles-distincts-a-paris_6816120_3224.html",
+     "date": "2026-11-28T15:22+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Manifestations partout en France contre les violences faites aux femmes",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-manifestations-partout-en-france-contre-les-violences-faites-aux-femmes",
+     "date": "2026-11-28T15:22+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Messieurs, arrêtez de vous vexer quand on parle de violences faites aux femmes",
+     "url": "https://www.courrierinternational.com/article/opinion-messieurs-arretez-de-vous-vexer-quand-on-parle-de-violences-faites-aux-femmes_222112_1",
+     "date": "2026-11-28T11:02+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+   "resume": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF said Israel had directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked with MSF logos. The o",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Deux employés de Médecins sans frontières tués par une frappe israélienne à Gaza",
+     "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/deux-employes-de-medecins-sans-frontieres-tues-par-une-frappe-israelienne-a-gaza_8304309.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-28T09:31+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-28T10:34+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+     "date": "2026-11-28T12:14+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "Économie",
+   "titre": "L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
+   "resume": "Vendredi, l’agence américaine a assorti d’une perspective négative la note actuelle de la dette française. Cela ouvre la voie à une possible dégradation à moyen terme. Le dérapage du déficit inquiète les investisseurs.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html",
+     "date": "2026-11-27T21:18+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "S&P maintient la note de la France mais menace de la dégrader, \"la faute à une politique économique qui soigne le mal par le mal\" selon Éric Coquerel",
+     "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-11-28T10:23+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Entrée en récession, la France a vécu un “vendredi noir”",
+     "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-entree-en-recession-la-france-a-vecu-un-vendredi-noir_291096",
+     "date": "2026-11-28T14:48+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "France",
+   "titre": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+   "resume": "Pour le candidat à la présidentielle de La France insoumise, la Chine occupe une place de choix dans sa « diplomatie des non-alignés ». Le mouvement a multiplié les signaux à l’égard de ce potentiel allié alors que Jean-Luc Mélenchon vante « une relation très profitable entre les deux pays ».",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
+     "date": "2026-11-29T04:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
+     "url": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-11-28T10:59+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
+     "url": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-28T10:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : une personne tuée dans des frappes russes nocturnes à Zaporijia",
+   "resume": "Deux autres personnes, dont une mineure, ont été blessées au cours de l’attaque, a annoncé Mykhaïlo Semikine, chef de l’administration militaire régionale, dans la nuit de samedi à dimanche.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : une personne tuée dans des frappes russes nocturnes à Zaporijia",
+     "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-une-personne-tuee-dans-des-frappes-russes-nocturnes-a-zaporijia_6816226_3210.html",
+     "date": "2026-11-29T04:20+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "La Russie subit des pertes vertigineuses dans la guerre en Ukraine",
+     "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261128-la-russie-subit-des-pertes-vertigineuses-dans-la-guerre-en-ukraine",
+     "date": "2026-11-28T23:01+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+   "resume": "Les Espagnols sont appelés à voter dimanche 29 novembre pour renouveler les deux chambres du Parlement, au terme d’une campagne particulièrement tendue. Un scrutin aux allures de référendum sur l’avenir du socialiste Pedro Sanchez comme premier ministre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
+     "date": "2026-11-29T04:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "REPORTAGE. \"Ma première préoccupation, c'est que Sánchez s'en aille\" : en Espagne, le rejet du gouvernement profite au parti d'extrême droite Vox",
+     "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-ma-premiere-preoccupation-c-est-que-sanchez-s-en-aille-en-espagne-le-rejet-du-gouvernement-profite-au-parti-d-extreme-droite-vox_8281901.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-28T09:19+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+   "resume": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+     "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+     "date": "2026-11-29T04:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Jensen Huang, patron de Nvidia : un homme de contradictions",
+     "url": "https://www.franceinfo.fr/replay-radio/portraits-d-actu/jensen-huang-patron-de-nvidia-un-homme-de-contradictions_8281856.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-28T07:45+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "resume": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Watch: Flight aborts landing at LAX due to earthquake",
+     "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29T00:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Pilot ordered to abort landing as earthquake shakes LAX",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+     "date": "2026-11-29T00:25+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-11-29",
+ "genere_le": "2026-11-29T05:31+00:00",
+ "articles_analyses": 261
+}
