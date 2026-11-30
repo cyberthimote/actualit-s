@@ -1,0 +1,328 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "La droite conservatrice remporte les législatives, l’extrême droite aux portes du gouvernement",
+   "resume": "Le Parti socialiste (PSOE) du Premier ministre Pedro Sánchez a été largement battu par les forces de droite, dimanche 29 novembre, lors des élections législatives espagnoles. Le Parti populaire (PP), arrivé en tête du scrutin, aura toutefois besoin du parti d’extrême droite Vox pour s’assurer une majorité au Parlement et gouverner le pays.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Espagne, la victoire des conservateurs aux législatives ouvre les portes du pouvoir au parti d’extrême droite Vox",
+     "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+     "date": "2026-11-30T04:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Législatives en Espagne : les réactions internationales après la victoire de la droite et de l’extrême droite",
+     "url": "https://www.lemonde.fr/international/article/2026/11/30/victoire-de-la-droite-et-de-l-extreme-droite-en-espagne-reactions-internationales-apres-les-legislatives_6816484_3210.html",
+     "date": "2026-11-30T02:29+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
+     "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+     "date": "2026-11-29T20:56+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Élections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-11-29T12:53+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "France",
+   "titre": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
+   "resume": "La décision de la cour d’appel est attendue pour le 30 novembre au procès en appel de Nicolas Sarkozy sur les soupçons de financement libyen de sa campagne présidentielle de 2007.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
+     "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
+     "date": "2026-11-30T04:51+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+     "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-11-29T19:59+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy joue sa liberté",
+     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+     "date": "2026-11-30T00:09+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+   "resume": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+     "url": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
+     "date": "2026-11-30T03:14+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
+     "url": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+     "date": "2026-11-29T23:37+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "RDC: l'épidémie d'Ebola franchit le seuil des 6000 morts",
+     "url": "https://www.rfi.fr/fr/afrique/20261129-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-franchit-le-seuil-des-6000-morts",
+     "date": "2026-11-29T18:20+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "L'Iran a utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post",
+   "resume": "L’Iran se serait servi de Starlink, l’internet par satellites développé par Elon Musk, pour attaquer des militaires américains au Moyen-Orient. C’est ce que révèle le Washington Post qui rapporte que le milliardaire ultra-conservateur aurait été furieux d’apprendre cette utilisation non autorisée.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "SpaceX dément le contenu d’un article du « Washington Post » selon lequel l’Iran aurait utilisé Starlink dans la guerre au Moyen-Orient",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+     "date": "2026-11-29T19:08+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "L'Iran a utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261129-l-iran-a-utilis%C3%A9-starlink-lors-d-attaques-contre-les-forces-am%C3%A9ricaines-selon-le-washington-post",
+     "date": "2026-11-29T21:04+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "L’Iran aurait utilisé Starlink pour attaquer des bases américaines dans le Golfe",
+     "url": "https://www.courrierinternational.com/article/telecommunications-l-iran-aurait-utilise-le-reseau-starlink-pour-attaquer-des-bases-americaines-dans-le-golfe_291294",
+     "date": "2026-11-29T15:25+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "14 Français arrêtés au Chili pour avoir pénétré sur un site archéologique",
+   "resume": "Quatorze Français ont été interpellés au Chili. Ils participaient à une course dans le désert d’Atacama et ont pénétré sur un site archéologique. C’est une vidéo publiée par leur sponsor qui est à l’origine de ces arrestations.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Chili : quatorze sportifs français arrêtés pour la profanation d’un site archéologique vieux de plus de 600 ans situé dans le désert d’Atacama",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-d-un-site-archeologique_6816369_3210.html",
+     "date": "2026-11-29T16:58+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "14 Français arrêtés au Chili pour avoir pénétré sur un site archéologique",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/14-francais-arretes-au-chili-pour-avoir-penetre-sur-un-site-archeologique_8306148.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-29T19:54+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Chili: 14 sportifs français arrêtés pour la profanation d'un site archéologique",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261129-chili-14-sportifs-fran%C3%A7ais-arr%C3%AAt%C3%A9s-pour-la-profanation-d-un-site-arch%C3%A9ologique",
+     "date": "2026-11-29T16:35+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "États-Unis : frayeur à Los Angeles après un séisme de magnitude 5",
+   "resume": "Aux États-Unis, la côte ouest a été secouée, samedi 28 novembre au matin, par un séisme de magnitude 5. L’aéroport de Los Angeles a notamment été touché. Un avion a dû renoncer à s’y poser.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Etats-Unis : un séisme de magnitude 5 secoue Los Angeles, aucune victime recensée",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
+     "date": "2026-11-28T21:43+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "États-Unis : frayeur à Los Angeles après un séisme de magnitude 5",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/etats-unis-frayeur-a-los-angeles-apres-un-seisme-de-magnitude-5_8305767.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-11-29T12:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+     "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29T02:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Why Spain's election is so important",
+   "resume": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Why Spain's election is so important",
+     "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29T08:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+     "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+     "date": "2026-11-30T03:17+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+     "date": "2026-11-30T01:39+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Spain swings right as Vox comes within reach of power",
+   "resume": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+     "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30T02:40+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Spain swings right as Vox comes within reach of power",
+     "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+     "date": "2026-11-30T04:34+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "resume": "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’ A Harry Styles fan has been hospitalised with multiple injuries after she fell from a balcony at the singer’s concert in Melbourne . Footage taken at the end of the show at Marvel stadium on Saturday night captured the moment the woman lost her balance after she climbed onto the railing to pose",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Harry Styles fan injured after falling from balcony at concert",
+     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29T21:00+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+     "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+     "date": "2026-11-30T00:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Pedro Sanchez concedes defeat in Spanish election",
+   "resume": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Spanish general election 2026: live results",
+     "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+     "date": "2026-11-29T22:19+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Pedro Sanchez concedes defeat in Spanish election",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+     "date": "2026-11-29T23:57+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Philippines: ouverture du procès de l'ex-président Duterte devant la CPI pour crimes contre l'humanité",
+   "resume": "Ce lundi 30 novembre s’ouvre aux Pays-Bas, devant la Cour pénale internationale à La Haye, le procès de l’ancien président philippin. Rodrigo Duterte fait face à trois chefs d’accusation de crimes contre l’humanité pour meurtre et tentative de meurtre qui auraient été commis lorsqu’il était maire de Davao, puis président entre novembre 2011 et mars 2019.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+     "date": "2026-11-29T17:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "Philippines: ouverture du procès de l'ex-président Duterte devant la CPI pour crimes contre l'humanité",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-philippines-ouverture-du-proc%C3%A8s-de-l-ex-pr%C3%A9sident-duterte-devant-la-cpi-pour-crimes-contre-l-humanit%C3%A9",
+     "date": "2026-11-29T23:03+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
+   "resume": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+     "date": "2026-11-29T21:23+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
+     "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
+     "date": "2026-11-29T21:42+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-11-30",
+ "genere_le": "2026-11-30T05:46+00:00",
+ "articles_analyses": 261
+}
