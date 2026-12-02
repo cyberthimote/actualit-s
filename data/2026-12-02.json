@@ -1,0 +1,363 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Warren Buffett, legendary investor, dies at 96",
+   "resume": "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffett",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/unique-en-son-genre-un-mentor-les-hommages-se-succedent-apres-la-mort-de-l-investisseur-americain-warren-buffet_6817408_3382.html",
+     "date": "2026-12-02T02:05+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Warren Buffett, le grand oracle de la finance, est mort",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html",
+     "date": "2026-12-01T23:35+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'investisseur américain Warren Buffett, l'un des hommes les plus riches de la planète, est mort à l'âge de 96 ans",
+     "url": "https://www.franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-02T06:17+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'investisseur américain Warren Buffett, l'un des hommes les plus riches de la planète, est mort à l'âge de 96 ans",
+     "url": "https://www.franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-02T06:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Nvidia : Jensen Huang devant le Congrès américain",
+   "resume": "Jensen Huang, patron de Nvidia, a dû s’expliquer devant des membres du Congrès américain ce mardi 1 décembre. Il a assuré ne pas avoir transmis d’informations sensibles à sa maîtresse chinoise soupçonnée d’espionnage. Empêtré dans un scandale mêlant adultère et espionnage, il avait démissionné avant d’être réhabilité grâce à l’intervention de Donald Trump.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Auditionné à huis clos par le Congrès, le PDG de Nvidia, Jensen Huang, dément avoir violé les règles américaines d’exportation, sans convaincre",
+     "url": "https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html",
+     "date": "2026-12-02T04:33+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Nvidia : Jensen Huang se défend devant le Congrès sur sa liaison avec Alice Huang et sur les ventes de puces",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/01/nvidia-jensen-huang-se-defend-sur-sa-liaison-avec-alice-huang-et-sur-les-ventes-de-puces_6817230_3234.html",
+     "date": "2026-12-01T14:57+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Nvidia : Jensen Huang devant le Congrès américain",
+     "url": "https://www.franceinfo.fr/internet/nvidia/nvidia-jensen-huang-devant-le-congres-americain_8310081.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-01T20:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Audition de Jensen Huang au Congrès : le patron de Nvidia jugé \"très naïf\" et peu transparent",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
+     "date": "2026-12-02T03:46+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
+   "resume": "L'élu new-yorkais était le grand favori du scrutin à huis clos, qui l'opposait au sénateur du Maryland Chris Van Hollen.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
+     "url": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/chuck-schumer-reelu-chef-des-democrates-au-senat-americain-se-dit-investi-d-une-lourde-responsabilite-face-a-donald-trump_8309997.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-01T19:56+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: Chuck Schumer réélu chef des sénateurs démocrates malgré les divisions internes",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-chuck-schumer-r%C3%A9%C3%A9lu-chef-des-s%C3%A9nateurs-d%C3%A9mocrates-malgr%C3%A9-les-divisions-internes",
+     "date": "2026-12-01T16:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Le démocrate Chuck Schumer, défié à gauche, sera le chef de la majorité au Sénat américain",
+     "url": "https://www.courrierinternational.com/article/etats-unis-le-democrate-chuck-schumer-defie-a-gauche-sera-le-chef-de-la-majorite-au-senat_292119",
+     "date": "2026-12-01T19:43+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Trump given ‘magnificent’ rug with his face on it",
+     "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-01T19:43+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Tributes flow for Michael Caine, dead at 93",
+   "resume": "Tributes have been flowing in for British actor Michael Caine who died at age 93.",
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
+     "url": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
+     "date": "2026-12-01T17:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "L'acteur oscarisé Michael Caine, icône britannique du cinéma, est mort à 93 ans",
+     "url": "https://www.rfi.fr/fr/culture/20261201-l-acteur-britannique-oscaris%C3%A9-michael-caine-est-mort-%C3%A0-93-ans",
+     "date": "2026-12-01T17:23+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Décès de Michael Caine, Nvidia et Venezuela : les informations de la nuit",
+     "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-deces-de-michael-caine-nvidia-et-venezuela-les-informations-de-la-nuit_292185",
+     "date": "2026-12-02T04:55+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Tributes flow for Michael Caine, dead at 93",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
+     "date": "2026-12-02T04:15+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "France",
+   "titre": "À suivre Loïc de la Mornais : le maire de Béziers, Robert Ménard, condamné à un an d'inéligibilité pour avoir refusé de célébrer un mariage",
+   "resume": "Dans cette première partie, Loïc de la Mornais revient sur la condamnation du maire de Béziers, Robert Ménard, à 10 000 euros d'amende et à un an d'inéligibilité pour avoir refusé de marier un Algérien sous obligation de quitter le territoire (OQTF). Une séquence à retrouver dans l'émission \"À suivre Loïc de la Mornais\", diffusée entre 20h30 et 23h sur la chaîne info, canal 16.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Robert Ménard, le maire de Béziers, condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de célébrer le mariage d’un homme sous OQTF",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html",
+     "date": "2026-12-01T15:15+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "À suivre Loïc de la Mornais : le maire de Béziers, Robert Ménard, condamné à un an d'inéligibilité pour avoir refusé de célébrer un mariage",
+     "url": "https://www.franceinfo.fr/politique/robert-menard/a-suivre-loic-de-la-mornais-le-maire-de-beziers-robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8310552.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-02T05:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: le maire de Béziers Robert Ménard condamné pour avoir refusé de marier une personne sous OQTF",
+     "url": "https://www.rfi.fr/fr/france/20261201-france-le-maire-de-b%C3%A9ziers-robert-m%C3%A9nard-condamn%C3%A9-pour-avoir-refus%C3%A9-de-marier-une-personne-sous-oqtf",
+     "date": "2026-12-01T22:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "France",
+   "titre": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
+   "resume": "Ces derniers jours, le chef de l’Etat est intervenu à plusieurs reprises dans le débat politique. Les prémices d’un activisme qui ne devrait pas faiblir d’ici à la fin de son mandat. Il n’écarte pas l’idée de se représenter à partir de 2032.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
+     "date": "2026-12-02T05:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron ne ferme pas la porte à une nouvelle candidature en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
+     "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-02T06:40+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France",
+     "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-va-annoncer-dans-quelques-jours-la-construction-de-huit-nouveaux-reacteurs-nucleaires-en-france_8310525.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-02T05:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs",
+     "url": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-01T18:58+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Inside a West Bank church set on fire by Israeli extremists",
+   "resume": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Inside a West Bank church set on fire by Israeli extremists",
+     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-01T19:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+     "date": "2026-12-01T14:14+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Israeli forces launch operation targeting six illegal West Bank settlements",
+     "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+     "date": "2026-12-02T06:28+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
+     "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
+     "date": "2026-12-02T05:52+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Le géant automobile américain Ford va cesser de produire des voitures en Allemagne",
+   "resume": "L'usine Ford de Cologne était l’un des sites historiques majeurs de l’industrie automobile européenne. Sa fermeture programmée à l'été 2028 est une nouvelle illustration de la crise que traverse le secteur automobile en Europe en général, et l'Allemagne en particulier.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Le géant automobile américain Ford va cesser de produire des voitures en Allemagne",
+     "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/le-geant-automobile-americain-ford-va-cesser-de-produire-des-voitures-en-allemagne_8287376.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-02T06:33+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "L'américain Ford arrêtera la production de voitures en Allemagne en 2028",
+     "url": "https://www.rfi.fr/fr/europe/20261201-l-am%C3%A9ricain-ford-arr%C3%AAtera-la-production-de-voitures-en-allemagne-en-2028",
+     "date": "2026-12-01T21:02+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Politique de détention israélienne des Palestiniens: \"Les gardiens veulent briser votre âme\"",
+   "resume": "A la une de la presse, ce mercredi 2 décembre, un grand reportage du Monde sur la politique israélienne de détention des Palestiniens, depuis le 7-Octobre. Israël, dont le gouvernement a condamné les attaques de colons contre des églises en Cisjordanie, dans la nuit du 1er décembre. L’accélération de la campagne pour la présidentielle, en France. Et des décorations de Noël aussi chères que hideuses à Sao Paulo, au Br",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Dans l’enfer carcéral israélien : « Les gardiens veulent briser votre âme »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/01/dans-l-enfer-carceral-israelien-les-gardiens-veulent-briser-votre-ame_6817277_3210.html",
+     "date": "2026-12-01T19:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Politique de détention israélienne des Palestiniens: \"Les gardiens veulent briser votre âme\"",
+     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261202-politique-de-d%C3%A9tention-isra%C3%A9lienne-des-palestiniens-les-gardiens-veulent-briser-votre-%C3%A2me",
+     "date": "2026-12-02T05:20+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "North Korea and China pledged closer ties in Kim's first state visit",
+   "resume": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "North Korea and China pledged closer ties in Kim's first state visit",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-02T05:04+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+     "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+     "date": "2026-12-01T14:50+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "L’Amazonie brésilienne a subi un nombre record d’incendies pour un mois de novembre en vingt-deux ans",
+   "resume": "Le ministre de l’environnement, Joao Paulo Capobianco, qui a survolé, mardi, des zones touchées, a décrit une situation « extrêmement grave », alors que plus de 21 500 foyers d’incendie ont été enregistrés lors du mois qui vient de s’achever.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’Amazonie brésilienne a subi un nombre record d’incendies pour un mois de novembre en vingt-deux ans",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/02/l-amazonie-bresilienne-a-subi-un-nombre-record-d-incendies-pour-un-mois-de-novembre-en-vingt-deux-ans_6817487_3244.html",
+     "date": "2026-12-02T04:58+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans",
+     "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-01T21:53+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Papua New Guinea rejects Bougainville’s bid for independence",
+   "resume": "Lawmakers vote against ratifying a referendum in which residents of Bougainville overwhelmingly chose independence.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+     "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+     "date": "2026-12-02T04:11+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Papua New Guinea rejects Bougainville’s bid for independence",
+     "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
+     "date": "2026-12-02T04:50+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-02",
+ "genere_le": "2026-12-02T06:42+00:00",
+ "articles_analyses": 283
+}
