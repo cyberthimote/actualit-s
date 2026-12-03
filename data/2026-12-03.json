@@ -1,0 +1,335 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Ukraine: 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
+   "resume": "Des frappes russes mercredi 2 décembre en pleine journée en Ukraine ont fait au moins 24 morts, dont dix à Kiev et six à Kharkiv, et ont endommagé l'ambassade d'Allemagne dans la capitale ukrainienne. Les frappes massives sont d'ordinaire effectuées de nuit pour compliquer le travail de la défense antiaérienne. « Pas de consensus » à l'Otan pour abattre des missiles russes au-dessus de l'Ukraine, affirme le secrétair",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Guerre en Ukraine : le cœur de Kiev ciblé par des drones russes",
+     "url": "https://www.lemonde.fr/international/video/2026/12/02/guerre-en-ukraine-le-c-ur-de-kiev-cible-par-des-drones-russes_6817604_3210.html",
+     "date": "2026-12-02T19:20+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ukraine : au moins huit morts dans des frappes russes sur Kiev et sa région",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-au-moins-huit-morts-dans-des-frappes-russes-sur-kiev-et-sa-region_8311692.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-02T20:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine: 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
+     "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev",
+     "date": "2026-12-02T17:08+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "L’ambassade d’Allemagne à Kiev endommagée dans l’explosion d’un drone russe",
+     "url": "https://www.courrierinternational.com/article/guerre-en-ukraine-l-ambassade-d-allemagne-a-kiev-endommagee-dans-l-explosion-d-un-drone-russe_292317",
+     "date": "2026-12-03T04:45+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Emmanuel Macron à la une de “Time” : ce n’est qu’un au revoir ?",
+   "resume": "Dans le cadre de son édition qui sortira en janvier prochain, le magazine américain est parti à la rencontre d’Emmanuel Macron. Le président de la République livre au média new-yorkais son ressenti sur ses deux mandats et évoque déjà ses futurs projets politiques.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Haute fonction publique : le bilan encore mitigé de la réforme de l’ENA voulue par Emmanuel Macron",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/02/haute-fonction-publique-le-bilan-encore-mitige-de-la-reforme-de-l-ena-voulue-par-emmanuel-macron_6817600_823448.html",
+     "date": "2026-12-02T18:54+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+     "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-03T06:54+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron, déjà candidat pour 2032 ?",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-deja-candidat-pour-2032_8311719.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-02T20:59+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-02T19:05+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le PSOE",
+   "resume": "Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches. Le chef du gouvernement, battu lors des législatives de dimanche, a dénoncé des mises en cause « absolument fausses ».",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le PSOE",
+     "url": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
+     "date": "2026-12-02T23:19+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le Premier ministre espagnol sortant, Pedro Sanchez, nommément mis en cause dans une enquête sur le Parti socialiste",
+     "url": "https://www.franceinfo.fr/monde/espagne/le-premier-ministre-espagnol-sortant-pedro-sanchez-nommement-mis-en-cause-dans-une-enquete-sur-le-parti-socialiste_8311644.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-02T19:59+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Espagne: Pedro Sanchez rattrapé par une enquête sur le Parti socialiste",
+     "url": "https://www.rfi.fr/fr/europe/20261202-espagne-pedro-sanchez-rattrap%C3%A9-par-une-enqu%C3%AAte-sur-le-parti-socialiste",
+     "date": "2026-12-02T21:52+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Israël: une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement",
+   "resume": "Gadi Eisenkot, principal rival de Benjamin Netanyahu, s'est dit mercredi 2 décembre toujours déterminé à former un nouveau gouvernement, malgré une crise qui a éclaté dans son camp après le veto posé par l'un de ses partenaires à une alliance avec un parti arabe.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël",
+     "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/une-crise-de-derniere-minute-complique-la-voie-de-gadi-eisenkot-vers-la-formation-d-un-gouvernement-en-israel_8311788.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-02T22:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Israël : Vers la fin de l’ère Netanyahu ?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261202-isra%C3%ABl-vers-la-fin-de-l-%C3%A8re-netanyahu",
+     "date": "2026-12-02T18:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Israël, Naftali Bennett complique la tâche de Gadi Eisenkot pour former un gouvernement",
+     "url": "https://www.france24.com/fr/moyen-orient/20261202-en-isra%C3%ABl-naftali-bennett-complique-la-t%C3%A2che-de-gadi-eisenkot-pour-former-un-gouvernement",
+     "date": "2026-12-02T16:21+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261202-isra%C3%ABl-une-crise-de-derni%C3%A8re-minute-complique-la-voie-d-eisenkot-vers-un-gouvernement",
+     "date": "2026-12-02T23:10+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Where will Warren Buffett's billions go?",
+   "resume": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "À suivre Loïc de la Mornais : Warren Buffett, mort d'un gourou du capitalisme",
+     "url": "https://www.franceinfo.fr/monde/usa/a-suivre-loic-de-la-mornais-warren-buffett-mort-d-un-gourou-du-capitalisme_8312238.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-03T06:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Mort de Warren Buffett : le milliardaire qui voulait taxer les riches inspire les \"millionnaires patriotes\" en France",
+     "url": "https://www.franceinfo.fr/monde/usa/mort-de-warren-buffett-le-milliardaire-qui-voulait-taxer-les-riches-inspire-les-millionnaires-patriotes-en-france_8311743.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-02T21:23+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Recalé d'Harvard, \"gold card\" chez McDonald's… Quatre choses à savoir sur l'investisseur américain Warren Buffett, mort à 96 ans",
+     "url": "https://www.franceinfo.fr/monde/usa/recale-d-harvard-gold-card-chez-mcdonald-s-quatre-choses-a-savoir-sur-l-investisseur-americain-warren-buffett-mort-a-96-ans_8311188.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-02T15:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Warren Buffett, milliardaire atypique entre Wall Street et philanthropie",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261202-warren-buffett-milliardaire-atypique-entre-wall-street-philanthropie",
+     "date": "2026-12-02T21:58+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "Économie",
+   "titre": "La Fondation Apprentis d'Auteuil appellent les candidats à la présidentielle à \"prendre le parti des jeunes\" et formule dix propositions",
+   "resume": "Dans un sondage consulté par France Inter, l'association démontre que plus de huit Français sur dix 86% souhaitent des initiatives pour faire entendre la voix des jeunes dans le débat public.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-attaquees-par-les-candidats-les-regions-repliquent_6817808_823448.html",
+     "date": "2026-12-03T04:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Fondation Apprentis d'Auteuil appellent les candidats à la présidentielle à \"prendre le parti des jeunes\" et formule dix propositions",
+     "url": "https://www.franceinfo.fr/economie/la-fondation-apprentis-d-auteuil-appellent-les-candidats-a-la-presidentielle-a-prendre-le-parti-des-jeunes-et-formule-dix-propositions_8312214.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-03T06:50+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Mali: Amnesty et des influenceurs en campagne pour la libération de «Rose vie chère»",
+   "resume": "Au Mali, Rokiatou Doumbia, alias « Rose vie chère » ou « Tantie Rose poivrons », est en prison depuis près de quatre ans pour avoir notamment dénoncé la cherté de la vie et critiqué les autorités de transition. En collaboration avec l’ONG Amnesty International, des influenceurs français se mobilisent pour leur consœur et appellent à sa libération.",
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Mali: Amnesty et des influenceurs en campagne pour la libération de «Rose vie chère»",
+     "url": "https://www.rfi.fr/fr/afrique/20261203-mali-amnesty-et-des-influenceurs-en-campagne-pour-la-lib%C3%A9ration-de-rose-vie-ch%C3%A8re",
+     "date": "2026-12-03T06:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Au Mali, dix ans de prison pour Rose Vie chère : “Initialement, son combat n’était pas politique”",
+     "url": "https://www.courrierinternational.com/article/interview-au-mali-dix-ans-de-prison-pour-rose-vie-chere-initialement-son-combat-n-etait-pas-politique_285849",
+     "date": "2026-12-03T04:20+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Watch: Moment drone strike hits near Kyiv Opera House",
+   "resume": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Watch: Moment drone strike hits near Kyiv Opera House",
+     "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-03T05:11+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Moment missile hits central Kyiv",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+     "date": "2026-12-03T02:24+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "BBC launches independent review of its coverage of Israel and Palestine",
+   "resume": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "BBC to launch review of its coverage of Israel-Palestine conflict",
+     "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+     "date": "2026-12-02T18:06+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "BBC launches independent review of its coverage of Israel and Palestine",
+     "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+     "date": "2026-12-03T02:41+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+   "resume": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-02T23:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+     "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+     "date": "2026-12-03T02:18+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+   "resume": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Rubio warns Ukraine war risks spreading into other countries",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-02T23:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+     "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+     "date": "2026-12-03T00:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Paraguay’s former first lady charged with money laundering",
+   "resume": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-02T17:17+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Paraguay’s former first lady charged with money laundering",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+     "date": "2026-12-03T00:36+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-03",
+ "genere_le": "2026-12-03T06:59+00:00",
+ "articles_analyses": 283
+}
