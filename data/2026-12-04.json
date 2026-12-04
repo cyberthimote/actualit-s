@@ -1,0 +1,342 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Puces Nvidia : Jensen Huang aux aveux",
+   "resume": "Le patron de Nvidia, Jensen Huang, reconnaît que des puces de son entreprise ont été introduites clandestinement en Chine. Auditionné au Sénat américain, il écarte toute responsabilité de la société Megaspeed. Entre soupçons d’espionnage, liens avec Donald Trump et enjeux de sécurité nationale, quelles conséquences pour le géant américain ? Guillaume Grallet, rédacteur en chef tech et sciences au Point et chroniqueur",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+     "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+     "date": "2026-12-04T04:28+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "En image, Jensen Huang entendu au Congrès américain sur l’affaire Nvidia",
+     "url": "https://www.lemonde.fr/international/video/2026/12/03/en-image-jensen-huang-entendu-au-congres-americain-sur-l-affaire-nvidia_6817949_3210.html",
+     "date": "2026-12-03T21:05+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
+     "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
+     "date": "2026-12-03T16:18+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Jensen Huang face au Congrès américain : \"Vous croyez qu'Elvis est toujours en vie ?\"",
+     "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-face-au-congres-americain-vous-croyez-qu-elvis-est-toujours-en-vie_8313324.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-03T21:09+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
+   "resume": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
+     "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
+     "date": "2026-12-04T04:37+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
+     "date": "2026-12-04T03:24+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04T04:22+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+     "date": "2026-12-04T05:12+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : Paris dénonce un « faux grossier » à l’origine de la convocation par la Russie des ambassadeurs français et britannique",
+   "resume": "Le porte-parole du Kremlin et le ministère de la défense russe ont affirmé, jeudi, que plusieurs pays européens préparaient l’annexion de l’enclave russe de Kaliningrad, située entre la Pologne et la Lituanie. Ces accusations font écho à une prétendue transcription d’un entretien téléphonique entre Emmanuel Macron et le premier ministre britannique, Andy Burnham.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : Paris dénonce un « faux grossier » à l’origine de la convocation par la Russie des ambassadeurs français et britannique",
+     "url": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-paris-denonce-un-faux-grossier-a-l-origine-de-la-convocation-par-la-russie-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
+     "date": "2026-12-03T22:15+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Moscou convoque les ambassadeurs français et britannique après la \"fuite\" d'un document qualifié de \"faux grossier\" par Paris",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-03T19:19+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Moscou convoque les ambassadeurs français et britannique après la \"fuite\" d'un document qualifié de \"faux grossier\" par Paris",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-03T19:19+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "\"Un faux grossier\" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou",
+     "url": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
+     "date": "2026-12-03T18:14+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+   "resume": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor Jus",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Carney abandons 2030 climate target as his major projects bill advances",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04T01:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "date": "2026-12-04T05:24+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Canada’s controversial bill to fast-track projects clears House of Commons",
+     "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+     "date": "2026-12-04T02:03+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "France",
+   "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
+   "resume": "A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence en forme de meeting devant 2 000 personnes.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
+     "date": "2026-12-03T21:04+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Présidentielle 2027 : \"Si le RN gagne, je ne suis pas certain qu'il restera grand-chose de la droite traditionnelle\", admet Julien Aubert, vice-président de LR",
+     "url": "https://www.franceinfo.fr/elections/presidentielle-2027-si-le-rn-gagne-je-ne-suis-pas-certain-qu-il-restera-grand-chose-de-la-droite-traditionnelle-admet-julien-aubert-vice-president-de-lr_8313237.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-03T19:21+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
+     "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261203-pr%C3%A9sidentielle-2027-lisnard-monte-dans-les-sondages-visite-%C3%A0-rome-de-marine-le-pen",
+     "date": "2026-12-03T18:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Syrie : l'ex-général Bassam al-Hassan écroué en France dans l'affaire des attaques chimiques de 2013",
+   "resume": "L'ancien général ⁠syrien Bassam al-Hassan, remis ​mercredi à la France par les autorités libanaises, a été mis en ​examen jeudi pour complicité de crimes contre l'humanité et de guerre pour son implication présumée dans les attaques au sarin qui ont fait plus de 1 400 ​morts ‌en Syrie en 2013 sous le mandat de Bachar ⁠al-Assad.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’ex-général syrien Bassam Al-Hassan mis en examen en France pour crimes contre l’humanité",
+     "url": "https://www.lemonde.fr/international/article/2026/12/03/l-ex-general-syrien-bassam-al-hassan-mis-en-examen-en-france-pour-crimes-contre-l-humanite_6817933_3210.html",
+     "date": "2026-12-03T17:57+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Attaques chimiques en Syrie : l'ex-général Bassam al-Hassan mis en examen en France pour \"complicité de crimes contre l'humanité\"",
+     "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaques-chimiques-en-syrie-l-ex-general-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-contre-l-humanite_8313012.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-03T16:39+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Syrie : l'ex-général Bassam al-Hassan écroué en France dans l'affaire des attaques chimiques de 2013",
+     "url": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
+     "date": "2026-12-03T18:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "France",
+   "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
+   "resume": "Le président du groupe du Rassemblement national à l'Assemblée \"conteste formellement toute infraction pénale\" et dénonce \"une opération politique\".",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Deux enquêtes ouvertes concernant Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/04/deux-enquetes-ouvertes-concernant-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_6817969_823448.html",
+     "date": "2026-12-03T23:38+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
+     "url": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-04T05:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+   "resume": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city. Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accu",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04T04:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+     "date": "2026-12-04T05:24+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+   "resume": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04T05:10+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+     "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+     "date": "2026-12-04T03:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+   "resume": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+     "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+     "date": "2026-12-03T20:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+     "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
+     "date": "2026-12-04T05:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "resume": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-03T22:21+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+     "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+     "date": "2026-12-03T19:15+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "France",
+   "titre": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+   "resume": "Une quarantaine de députés du bloc central, de la droite et du groupe indépendant LIOT ont saisi la justice, estimant que les propos de Mme Panot pourraient relever d’une tentative d’influencer un vote par la « menace », un délit prévu par le code électoral.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
+     "date": "2026-12-03T20:04+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ne plus voir ses grands-parents s'ils ne votent pas LFI ?",
+     "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ne-plus-voir-ses-grands-parents-s-ils-ne-votent-pas-lfi_8313210.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-03T18:06+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Mathilde Panot appelle les jeunes à convaincre \"leurs parents et grands-parents\" de voter LFI",
+     "url": "https://www.franceinfo.fr/politique/la-france-insoumise/mathilde-panot-appelle-les-jeunes-a-convaincre-leurs-parents-et-grands-parents-de-voter-lfi_8312880.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-03T15:01+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-04",
+ "genere_le": "2026-12-04T05:39+00:00",
+ "articles_analyses": 298
+}
