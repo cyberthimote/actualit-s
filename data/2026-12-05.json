@@ -1,0 +1,363 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "resume": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+     "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
+     "date": "2026-12-04T19:58+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
+     "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-04T19:57+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de \"raclure\"",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
+     "date": "2026-12-04T19:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
+     "date": "2026-12-04T22:57+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
+   "resume": "La chanteuse, figure emblématique de la lutte pour les droits civiques, connue notamment pour “Strange Fruit”, fait partie des 63 personnes graciées ou ayant obtenu une commutation de peine cette semaine.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, graciée à titre posthume par Donald Trump",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
+     "date": "2026-12-05T01:48+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
+     "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911",
+     "date": "2026-12-05T04:50+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Trump posthumously pardons jazz legend Billie Holiday",
+     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04T21:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Donald Trump posthumously pardons jazz great Billie Holiday",
+     "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+     "date": "2026-12-05T02:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "France",
+   "titre": "Le militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"",
+   "resume": "Andreas Malm, maître de conférences et militant écologiste et pro-palestinien, a été expulsé par les autorités françaises vers la Suède vendredi 4 décembre. La veille, le Suédois de 49 ans avait été arrêté à Paris, où il séjournait pour donner une série de conférences.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Andreas Malm, universitaire suédois et militant propalestinien, expulsé de France vers Stockholm pour ses propos sur le 7-Octobre",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/04/andreas-malm-militant-anticapitaliste-et-pro-palestinien-expulse-de-france-vers-la-suede_6818289_823448.html",
+     "date": "2026-12-04T17:58+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html",
+     "date": "2026-12-04T00:51+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"",
+     "url": "https://www.franceinfo.fr/politique/la-france-insoumise/le-militant-suedois-andreas-malm-arrete-et-expulse-de-france-lfi-denonce-un-scandale-politique_8315337.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-04T19:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+     "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+     "date": "2026-12-04T18:48+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix",
+   "resume": "Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usurpant l’identité d’une journaliste du « Monde » a même été diffusé, jeudi, pour tenter de crédibiliser un complot.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
+     "date": "2026-12-05T05:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-04T19:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-04T19:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine: Moscou invoque le prétendu échange Macron-Burnham pour remettre en cause la participation des Européens aux négociations",
+     "url": "https://www.rfi.fr/fr/europe/20261204-ukraine-moscou-invoque-le-pr%C3%A9tendu-%C3%A9change-macron-burnham-pour-remettre-en-cause-la-participation-des-europ%C3%A9ens-aux-n%C3%A9gociations",
+     "date": "2026-12-04T13:35+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+   "resume": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman A US F-16 fighter jet crashed near the strait of Hormuz on Friday, with the pilot rescued by a US drone boat, a US official said on Friday. US Central Command later confirmed the unnamed official’s report, saying that an F-16 pilot was rescued “following an emergency ejection near the coast o",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-05T03:57+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "date": "2026-12-05T04:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+     "date": "2026-12-05T04:16+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "date": "2026-12-05T02:14+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Cuba : un avion lance sur La Havane des tracts appelant à des \"élections\"",
+   "resume": "Un petit avion avec un cœur et un symbole \"peace and love\" dessinés sur les ailes a survolé La Havane vendredi et lancé des tracts appelant à des \"élections transparentes\" à Cuba. Le président Miguel Diaz-Canel a qualifié cet acte de \"provocation\". Un responsable au sein du département d'État américain a affirmé à l'AFP qu'il n'y avait pas \"d'implication du gouvernement américain\" dans ce survol.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du peuple cubain », la piste d’une initiative individuelle",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/a-cuba-derriere-le-survol-d-un-petit-avion-appelant-a-l-independance-du-peuple-cubain-la-piste-d-une-initiative-individuelle_6818297_3211.html",
+     "date": "2026-12-05T02:32+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cuba : un avion lance sur La Havane des tracts appelant à des \"élections\"",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections",
+     "date": "2026-12-04T17:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Cuba: un avion survole La Havane et largue des tracts appelant à des élection transparentes",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-cuba-un-avion-survole-la-havane-et-largue-des-tracts-appelant-%C3%A0-des-%C3%A9lection-transparentes",
+     "date": "2026-12-04T22:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "France",
+   "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+   "resume": "Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
+     "date": "2026-12-04T17:08+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+     "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-04T17:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen",
+     "url": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen",
+     "date": "2026-12-04T20:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "France",
+   "titre": "Une marche contre le racisme et en hommage à Pengo Bossio Wangi s’est déroulé à Paris, après la cérémonie pour les victimes de l’attentat de Trappes et de La Verrière",
+   "resume": "Au terme de la cérémonie, le portrait de Pengo Bossio Wangi a été escorté en dehors de la cour d’honneur, suivi par ses proches et le premier ministre. Place de la République, étaient notamment présents la secrétaire générale de la CGT, Sophie Binet, le maire de Trappes, Ali Rabeh, et Jean-Luc Mélenchon.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Une marche contre le racisme et en hommage à Pengo Bossio Wangi s’est déroulé à Paris, après la cérémonie pour les victimes de l’attentat de Trappes et de La Verrière",
+     "url": "https://www.lemonde.fr/societe/live/2026/12/04/en-direct-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-une-marche-contre-le-racisme-et-en-hommage-a-pengo-bossio-wangi-se-deroule-a-paris-apres-la-ceremonie-aux-invalides_6818195_3224.html",
+     "date": "2026-12-04T14:48+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La présence du RN à l'hommage national aux victimes de l'attentat raciste de Trappes suscite la polémique",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/la-presence-du-rn-a-l-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-suscite-la-polemique_8314431.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-04T13:09+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Attentat raciste à Trappes : la soeur de Pengo Bossio Wangi témoigne",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne",
+     "date": "2026-12-04T16:32+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "resume": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+     "date": "2026-12-05T00:42+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-05T02:34+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "Économie",
+   "titre": "Christine Lagarde élue présidente du Forum économique mondial",
+   "resume": "Le conseil d'administration a voté à l'unanimité en sa faveur pour lui proposer de prendre la présidence de l'organisation, a affirmé le Forum économique mondial.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
+     "date": "2026-12-04T17:42+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Christine Lagarde élue présidente du Forum économique mondial",
+     "url": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-04T20:26+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Incendie dans un site nucléaire en Russie",
+   "resume": "À 400 kilomètres à l’est de Moscou, une explosion s’est produite sur le site nucléaire de Sarov. Cette déflagration dans un centre de munitions a fait cinq morts et provoqué un incendie. Selon Moscou, aucun signe de rejet radioactif n’a été enregistré.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : Paris et Londres appellent la Russie à s’engager sérieusement dans les négociations de paix, tandis que Moscou les menace de représailles",
+     "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-paris-et-londres-appellent-la-russie-a-s-engager-serieusement-dans-les-negociations-de-paix-tandis-que-moscou-les-menace-de-represailles_6816226_3210.html",
+     "date": "2026-12-04T19:49+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Incendie dans un site nucléaire en Russie",
+     "url": "https://www.franceinfo.fr/monde/russie/incendie-dans-un-site-nucleaire-en-russie_8315373.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-04T20:03+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Climat: l’Organisation maritime internationale reporte à nouveau son plan mondial de décarbonation du secteur",
+   "resume": "L'Organisation maritime internationale (OMI), l'agence maritime de l'ONU, reporte d'un an l'adoption de son projet de décarbonation des navires, un accord qui vise la neutralité climatique d'ici 2050. Après une semaine de négociations, les États ont donc de nouveau échoué à finaliser un accord qui aurait dû être adopté l'an dernier.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
+     "date": "2026-12-04T14:07+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "Climat: l’Organisation maritime internationale reporte à nouveau son plan mondial de décarbonation du secteur",
+     "url": "https://www.rfi.fr/fr/environnement/20261204-climat-l-organisation-maritime-internationale-reporte-%C3%A0-nouveau-son-plan-mondial-de-d%C3%A9carbonation-du-secteur",
+     "date": "2026-12-04T19:23+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-05",
+ "genere_le": "2026-12-05T05:29+00:00",
+ "articles_analyses": 284
+}
