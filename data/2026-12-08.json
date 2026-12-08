@@ -1,0 +1,328 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "resume": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Etats-Unis : Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
+     "date": "2026-12-08T14:26+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La figure de la gauche américaine Alexandria Ocasio-Cortez candidate au Sénat en 2028",
+     "url": "https://www.franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-08T14:34+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "États-Unis : la députée Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
+     "date": "2026-12-08T14:40+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "États-Unis : Ocasio-Cortez vise le Sénat, la présidence attendra",
+     "url": "https://www.courrierinternational.com/article/politique-etats-unis-ocasio-cortez-vise-le-senat-la-presidence-attendra_293894",
+     "date": "2026-12-08T15:11+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "L’AfD prend la tête de la Saxe-Anhalt, une première dans l’Allemagne d’après-guerre",
+   "resume": "Un peu plus de trois mois après la victoire de l’AfD aux élections régionales, Ulrich Siegmund a été élu mardi ministre-président de Saxe-Anhalt au second tour par le Parlement régional. C’est la première fois depuis la fondation de la République fédérale d’Allemagne en 1949 qu’un responsable d’extrême droite prend la tête d’un Land. Analyse avec Noémie Roche, journaliste, et Jeanette Süß, analyste politique au Comit",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+     "date": "2026-12-08T11:54+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "En Saxe-Anhalt, le parti d’extrême droite AfD sur le point d’accéder à la tête d’un gouvernement régional pour la première fois",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/en-saxe-anhalt-l-afd-sur-le-point-de-faire-rentrer-l-extreme-droite-allemande-aux-portes-du-pouvoir-d-une-region-pour-la-premiere-fois_6819157_3211.html",
+     "date": "2026-12-08T06:57+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Allemagne, le candidat de l'AfD Ulrich Siegmund élu à la tête de la Saxe-Anhalt, l'extrême droite dirigera une région pour la première fois depuis 1945",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-le-candidat-de-l-afd-ulrich-siegmund-elu-a-la-tete-de-la-saxe-anhalt-l-extreme-droite-dirigera-une-region-pour-la-premiere-fois-depuis-1945_8320014.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-08T13:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "L’AfD prend la tête de la Saxe-Anhalt, une première dans l’Allemagne d’après-guerre",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-dans-l-allemagne-d-apr%C3%A8s-guerre",
+     "date": "2026-12-08T15:12+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Syrie, deux ans après Assad : comment refaire société ?",
+   "resume": "Le 8 décembre 2024, la dynastie des Assad tombait après cinquante-quatre ans de règne sans partage sur le pays. Après quatorze années de guerre qui ont ravagé la Syrie et fait un demi-million de morts, la Syrie a connu l’un des plus grands mouvements de retour de population de ce siècle.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Syrie, les zones d’ombre du Fonds souverain de l’après-Assad, entre fortunes de l’ancien régime et bouis-bouis de sandwich shawarma",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-zones-d-ombre-du-fonds-souverain-de-l-apres-assad-entre-fortunes-de-l-ancien-regime-et-bouis-bouis-de-sandwich-shawarma_6819500_3210.html",
+     "date": "2026-12-08T15:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Syrie, deux ans après Assad : comment refaire société ?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261208-syrie-deux-ans-apr%C3%A8s-assad-comment-refaire-soci%C3%A9t%C3%A9",
+     "date": "2026-12-08T13:37+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Syrie: deux ans après la chute de Bachar el-Assad, les attentes de justice et de reconstruction restent immenses",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261208-syrie-deux-ans-apr%C3%A8s-la-chute-de-bachar-al-assad-les-attentes-de-justice-et-de-reconstruction-restent-immenses",
+     "date": "2026-12-08T06:04+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable",
+     "date": "2026-12-07T17:54+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Budget de la Sécurité sociale : Lecornu se prépare à engager le gouvernement avec le 49.3",
+   "resume": "Faute d'accord en commission mixte paritaire, le gouvernement se prépare à recourir à l'article 49.3 pour faire adopter le budget de la Sécurité sociale sans vote. Au total, sept recours au 49.3 pourraient être nécessaires pour adopter les deux budgets, celui de l'État et celui de la Sécurité sociale, avec à chaque fois le risque d'une motion de censure. Le point avec Johan Bodin, reporter à l’Assemblée nationale.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, budget de la Sécurité sociale 2027 : Sébastien Lecornu pourrait dégainer le premier d’une longue série de 49.3 pour faire adopter les textes budgétaires avant Noël",
+     "url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-avant-un-probable-49-3-le-gouvernement-suspendu-au-soutien-du-rn-pour-eviter-la-censure_6819389_823448.html",
+     "date": "2026-12-08T13:03+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le budget de la Sécurité sociale à nouveau étudié à l'Assemblée, avec la menace d'un recours au 49.3",
+     "url": "https://www.franceinfo.fr/economie/budget/le-budget-de-la-securite-sociale-a-nouveau-etudie-a-l-assemblee-avec-la-menace-d-un-recours-au-49-3_8319426.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-08T07:13+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Budget de la Sécurité sociale : Lecornu se prépare à engager le gouvernement avec le 49.3",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-de-la-s%C3%A9curit%C3%A9-sociale-lecornu-se-pr%C3%A9pare-%C3%A0-engager-le-gouvernement-avec-le-49-3",
+     "date": "2026-12-08T14:02+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : une coalition européenne débloque 100 millions d’euros pour protéger la population civile ; les Etats-Unis menacent de mettre fin à leur aide",
+   "resume": "Cette somme doit servir en partie à la construction en urgence d’abris mobiles pour protéger les Ukrainiens contre les frappes aériennes et leur permettre de se réchauffer en cas de coupures d’électricité. Selon le « Wall Street Journal », le Pentagone prépare une directive prévoyant, en cas de shutdown budgétaire, la suspension de toute aide militaire à l’Ukraine.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : une coalition européenne débloque 100 millions d’euros pour protéger la population civile ; les Etats-Unis menacent de mettre fin à leur aide",
+     "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-une-coalition-europeenne-debloque-100-millions-d-euros-pour-proteger-la-population-civile-les-etats-unis-menacent-de-mettre-fin-a-leur-aide_6818765_3210.html",
+     "date": "2026-12-08T13:29+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Une coalition de pays européens promet 100 millions d'euros d'aide à l'Ukraine pour sa protection civile",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-l-ukraine-pour-sa-protection-civile_8319996.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-08T12:37+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Derrière l'image : une directive européenne pour protéger les coursiers",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-derri%C3%A8re-l-image-une-directive-europ%C3%A9enne-pour-prot%C3%A9ger-les-coursiers",
+     "date": "2026-12-08T14:10+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+   "resume": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeake",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Far right takes power in German state for first time since World War Two",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-08T15:00+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+     "date": "2026-12-08T15:43+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "France",
+   "titre": "\"L'heure de vérité\". Avec David Lisnard",
+   "resume": "Jeudi 10 décembre à 20h40 sur France 2, dans \"L'Heure de vérité\", Caroline Roux reçoit David Lisnard, candidat à l’élection présidentielle.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
+     "date": "2026-12-08T08:15+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"L'heure de vérité\". Avec David Lisnard",
+     "url": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/l-heure-de-verite-avec-david-lisnard_8315673.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-08T15:13+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "Économie",
+   "titre": "La grève des marins remorqueurs français en défense du pavillon français suspendue",
+   "resume": "Les marins contestent la procédure d’infraction de la Commission européenne demandant à la France, l’Italie et l’Espagne de mettre fin à l’obligation de battre le pavillon national pour les navires de remorquage.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La grève des marins remorqueurs français en défense du pavillon français suspendue",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/08/la-greve-des-marins-remorqueurs-francais-en-defense-du-pavillon-francais-suspendue_6819503_3234.html",
+     "date": "2026-12-08T15:02+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les marins remorqueurs suspendent leur grève après \"des avancées décisives\"",
+     "url": "https://www.franceinfo.fr/economie/greve/les-marins-remorqueurs-suspendent-leur-greve-apres-des-avancees-decisives_8320062.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-08T12:31+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "Économie",
+   "titre": "Ecoles, bureaux de poste, hôpitaux... Un observatoire des mobilisations locales pour recenser les luttes et sauver les services publics",
+   "resume": "\"Il y a beaucoup d'habitants qui se mobilisent aujourd'hui pour sauvegarder leur service public de proximité, que ce soit un bureau de poste, une école ou un hôpital\", rappelle Rémy Bajolet, cofondateur de l'initiative Voix locales, invité mardi sur ICI.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Services publics : un observatoire pour mesurer les reculs et mettre en avant les mobilisations locales",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/08/services-publics-un-observatoire-pour-mesurer-les-reculs-et-mettre-en-avant-les-mobilisations-locales_6819398_823448.html",
+     "date": "2026-12-08T05:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ecoles, bureaux de poste, hôpitaux... Un observatoire des mobilisations locales pour recenser les luttes et sauver les services publics",
+     "url": "https://www.franceinfo.fr/societe/un-observatoire-des-mobilisations-locales-pour-recenser-les-luttes-et-sauver-les-services-publics_8320137.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-08T13:52+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Belgian prison break: How did a murderer escape dressed as her daughter?",
+   "resume": "Jessica Lancini, serving 30 years for killing her ex-husband, swapped places with her daughter during a prison visit.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Belgian murderer swaps clothes with daughter to escape prison",
+     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07T17:08+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Belgian prison break: How did a murderer escape dressed as her daughter?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/belgian-prison-break-how-did-a-murderer-escape-dressed-as-her-daughter?traffic_source=rss",
+     "date": "2026-12-08T13:23+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
+   "resume": "Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions se poursuivent avec les ultra-orthodoxes pour élargir sa coalition, l’ancien général doit désormais faire face maintenant à une sorte de mutinerie au sein même de son parti.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Israël : Gadi Eisenkot en passe de détrôner Benyamin Netanyahou",
+     "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/israel-gadi-eisenkot-en-passe-de-detroner-benyamin-netanyahou_8319516.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-08T07:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
+     "date": "2026-12-08T13:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Pourquoi la fusion entre Tesla et SpaceX a capoté “à la dernière minute”",
+   "resume": "La naissance du géant de l’intelligence artificielle était une affaire de jours. Mais lundi 7 décembre, SpaceX a annoncé ne pas avoir réussi à trouver un accord avec Tesla, faute d’entente sur la valorisation du constructeur automobile. La presse économique analyse les dessous de cet échec cinglant pour Elon Musk, PDG des deux entreprises.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
+     "date": "2026-12-07T21:46+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Pourquoi la fusion entre Tesla et SpaceX a capoté “à la dernière minute”",
+     "url": "https://www.courrierinternational.com/article/economie-pourquoi-la-fusion-entre-tesla-et-spacex-a-capote-a-la-derniere-minute_293875",
+     "date": "2026-12-08T13:16+00:00",
+     "acces": "mixte"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-08",
+ "genere_le": "2026-12-08T15:49+00:00",
+ "articles_analyses": 282
+}
