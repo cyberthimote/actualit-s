@@ -1,0 +1,335 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Vladimir Poutine : le show à l'américaine ?",
+   "resume": "Le président russe a organisé son rendez-vous annuel de propagande intitulé \"Ligne Directe\", une vraie fausse conférence de presse où les questions sont filtrées et les réponses attendues. Cela fait plus de 20 ans que le maitre du kremlin tient ce grand show.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Vladimir Poutine feint de répliquer à l’Europe : « Il ne faut pas nous traiter comme des citoyens de seconde zone »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/vladimir-poutine-feint-de-repliquer-a-l-europe-il-ne-faut-pas-nous-traiter-comme-des-citoyens-de-seconde-zone_6820381_3210.html",
+     "date": "2026-12-10T18:40+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\" avec la France après la présidentielle de 2027",
+     "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/vladimir-poutine-se-dit-pret-a-retablir-des-relations-pleines-et-entieres-avec-la-france-apres-la-presidentielle-de-2027_8323536.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-10T12:33+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Conférence de presse de Vladimir Poutine : le président assure n'avoir \"jamais envisagé\" entrer en guerre contre l'Europe",
+     "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/conference-de-presse-de-vladimir-poutine-le-president-assure-n-avoir-jamais-envisage-entrer-en-guerre-contre-l-europe_8323662.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-10T14:49+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Vladimir Poutine répond à France TV sur la présidentielle française",
+     "url": "https://www.franceinfo.fr/monde/russie/v-poutine-repond-a-france-tv-sur-les-presidentielles-en-france_8323689.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-10T14:21+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "A peine au pouvoir, l'AfD entame la procédure pour rompre avec l'audiovisuel public en Saxe-Anhalt",
+   "resume": "À peine arrivée au pouvoir en Saxe-Anhalt, l'extrême droite allemande a déclenché jeudi la procédure en vue de la résiliation des contrats passés avec l'audiovisuel public dans ce Land d'ex-RDA, une mesure phare de son programme vivement critiquée par les journalistes.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
+     "date": "2026-12-10T18:03+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Tout juste arrivée au pouvoir, l'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/tout-juste-arrivee-au-pouvoir-l-extreme-droite-allemande-lance-en-saxe-anhalt-une-procedure-pour-resilier-les-contrats-de-l-audiovisuel-public_8323737.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-10T14:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Tout juste arrivée au pouvoir, l'extrême droite allemande lance en Saxe-Anhalt une procédure pour résilier les contrats de l'audiovisuel public",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/tout-juste-arrivee-au-pouvoir-l-extreme-droite-allemande-lance-en-saxe-anhalt-une-procedure-pour-resilier-les-contrats-de-l-audiovisuel-public_8323737.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-10T14:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "A peine au pouvoir, l'AfD entame la procédure pour rompre avec l'audiovisuel public en Saxe-Anhalt",
+     "url": "https://www.france24.com/fr/info-en-continu/20261210-a-peine-au-pouvoir-l-afd-entame-la-proc%C3%A9dure-pour-rompre-avec-l-audiovisuel-public-en-saxe-anhalt",
+     "date": "2026-12-10T18:41+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Israël : Eisenkot promet de \"guérir\" une société divisée",
+   "resume": "Lors de son discours devant la Knesset avant le vote de confiance sur son gouvernement, Gadi Eisenkot a affirmé jeudi vouloir assurer l'existence d'Israël en tant qu'État \"juif, démocratique, égalitaire, libéral et fort\", en mettant l'accent sur la solidarité au sein d'une société profondément divisée.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "\"Notre chemin ne sera pas le même que le gouvernement sortant\", promet Gadi Eisenkot, aux portes du pouvoir en Israël",
+     "url": "https://www.franceinfo.fr/monde/israel/notre-chemin-ne-sera-pas-le-meme-que-le-gouvernement-sortant-promet-gadi-eisenkot-aux-portes-du-pouvoir-en-israel_8324139.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-10T19:52+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Israël : Eisenkot promet de \"guérir\" une société divisée",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
+     "date": "2026-12-10T16:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
+     "date": "2026-12-10T18:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Dario Amodei, patron d’Anthropic, désigné personnalité de l’année par le magazine “Time”",
+   "resume": "Le directeur d’Anthropic, l’entreprise spécialisée dans l’intelligence artificielle qui a connu un essor fulgurant en 2026, est nommé “personnalité de l’année” par l’hebdomadaire américain. Dans le portrait qu’il lui consacre, le magazine estime que malgré le succès de sa société, Dario Amodei “reste un paradoxe déroutant”.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html",
+     "date": "2026-12-10T15:51+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "La \"personnalité de l'année\" est le patron d'Anthropic, Dario Amodei",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-la-personnalit%C3%A9-de-l-ann%C3%A9e-est-le-patron-d-anthropic-dario-amodei",
+     "date": "2026-12-10T15:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Dario Amodei, patron d’Anthropic, désigné personnalité de l’année par le magazine “Time”",
+     "url": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465",
+     "date": "2026-12-10T16:46+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
+   "resume": "En recevant son prix jeudi à Oslo, la juriste sud-africaine Navi Pillay a critiqué les sanctions américaines et les mandats d'arrêt émis par la Russie contre des responsables de la Cour pénale internationale. Âgée de 85 ans, elle est récompensée pour une carrière au service du droit comme outil de paix.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Prix Nobel de la paix, Navanethem Pillay, fustige les attaques « honteuses » des grandes puissances contre la justice internationale",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/la-prix-nobel-de-la-paix-navanethem-pillay-fustige-les-attaques-honteuses-des-grandes-puissances-contre-la-justice-internationale_6820334_3210.html",
+     "date": "2026-12-10T14:27+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Israël accuse la lauréate du prix Nobel de la paix, Navi Pillay, de \"diaboliser l'Etat juif\"",
+     "url": "https://www.franceinfo.fr/monde/prix-nobel/israel-accuse-la-laureate-du-nobel-de-la-paix-navi-pillay-de-diaboliser-l-etat-juif_8323824.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-10T15:52+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
+     "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi",
+     "date": "2026-12-10T15:40+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "France",
+   "titre": "Emmanuel Macron dresse le bilan de son action en matière de défense et appelle à un « effort de transformation existentiel de nos armées »",
+   "resume": "Dans un discours prononcé, jeudi 10 décembre, à l’Ecole militaire, à Paris, le président de la République a rappelé que la dissuasion nucléaire devait rester la « clé de voûte » de la défense française et a réaffirmé son engagement en faveur d’un renforcement de la défense européenne.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Emmanuel Macron dresse le bilan de son action en matière de défense et appelle à un « effort de transformation existentiel de nos armées »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/emmanuel-macron-dresse-le-bilan-de-son-action-en-matiere-de-defense-et-appelle-a-un-effort-de-transformation-existentiel-de-nos-armees_6820339_3210.html",
+     "date": "2026-12-10T15:06+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron estime que l'IA ouvre un \"nouvel âge\" de la guerre et appelle à un \"effort existentiel de transformation des armées\"",
+     "url": "https://www.franceinfo.fr/societe/armee-securite-defense/emmanuel-macron-estime-que-l-ia-ouvre-un-nouvel-age-de-la-guerre-et-appelle-a-un-effort-existentiel-de-transformation-des-armees_8323404.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-10T11:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: Emmanuel Macron appelle à un «effort existentiel» pour les armées face à l'intelligence artificielle",
+     "url": "https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle",
+     "date": "2026-12-10T13:38+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "France",
+   "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+   "resume": "Cette date sera retenue si aucune question prioritaire de constitutionnalité n'est transmise au Conseil constitutionnel la semaine prochaine à l'issue de l'audience dédiée.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+     "date": "2026-12-10T19:23+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+     "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-10T19:29+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "France",
+   "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
+   "resume": "L’eurodéputée LFI a été condamnée, le 30 novembre, par le tribunal correctionnel de Paris, en raison d’un tweet, supprimé par la suite, citant l’auteur japonais d’un attentat meurtrier en Israël.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
+     "date": "2026-12-10T18:24+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Rima Hassan annonce saisir la Cour européenne des droits de l'homme après le classement sans suite de sa plainte contre Laurent Nuñez",
+     "url": "https://www.franceinfo.fr/politique/la-france-insoumise/la-plainte-de-rima-hassan-contre-laurent-nunez-apres-des-fuites-lors-de-sa-garde-a-vue-classee-sans-suite_8323848.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-10T17:43+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+   "resume": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T18:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+     "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
+     "date": "2026-12-10T18:20+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
+   "resume": "L’avocate sud-africaine a profité de la cérémonie de remise du prix Nobel de la paix, qui s’est tenue jeudi 10 décembre à Oslo, pour dénoncer les attaques répétées contre la justice internationale et la paix.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
+     "date": "2026-12-10T17:47+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "5 ans de guerre, quel cap pour Poutine ?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+     "date": "2026-12-10T18:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "5 ans de guerre, quel cap pour Poutine ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+     "date": "2026-12-10T18:54+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
+   "resume": "Revivez la prise de parole du Premier ministre israélien Benjamin Netanyahu à la Knesset le jeudi 10 décembre 2026 alors que Gadi Eisenkot a réussi à trouver un accord de coalition pour former un gouvernement.",
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
+     "date": "2026-12-10T17:19+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+     "date": "2026-12-10T17:09+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "France",
+   "titre": "Le Parlement adopte une proposition de loi pour soutenir la filière cinématographique française réformant notamment l'encadrement des cartes d'accès illimité",
+   "resume": "Le texte, adopté il y a près de trois ans par le Sénat, vient d'être validé à l'Assemblée. La ministre de la Culture promet une entrée en vigueur rapide.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Cartes illimitées, accès en zone rurale… une loi de soutien à la filière cinématographique française adoptée par le Parlement",
+     "url": "https://www.lemonde.fr/culture/article/2026/12/10/cartes-illimitees-acces-en-zone-rurale-une-loi-de-soutien-a-la-filiere-cinematographique-francaise-adoptee-par-le-parlement_6820324_3246.html",
+     "date": "2026-12-10T13:07+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le Parlement adopte une proposition de loi pour soutenir la filière cinématographique française réformant notamment l'encadrement des cartes d'accès illimité",
+     "url": "https://www.franceinfo.fr/culture/cinema/le-parlement-adopte-une-proposition-de-loi-pour-soutenir-la-filiere-cinematographique-francaise-reformant-notamment-l-encadrement-des-cartes-d-acces-illimite_8323728.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-10T16:48+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-10",
+ "genere_le": "2026-12-10T20:02+00:00",
+ "articles_analyses": 296
+}
