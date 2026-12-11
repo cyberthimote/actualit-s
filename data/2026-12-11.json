@@ -1,0 +1,356 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "France",
+   "titre": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+   "resume": "Après 458 jours à Matignon, Sébastien Lecornu poursuit son parcours comme un équilibriste, sur un fil politique plus que fragile. Le Premier ministre a de nouveau engagé la responsabilité de son gouvernement, vendredi 11 décembre, en dégainant un 49.3. Le Rassemblement national a annoncé qu'il n'a plus l'intention de censurer le budget de l'État. Retour sur les coulisses de cette manœuvre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html",
+     "date": "2026-12-11T16:21+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+     "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-11T21:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
+     "date": "2026-12-11T12:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Budget 2027 : Sébastien Lecornu durcit encore la copie et refuse de céder à Marine Le Pen",
+     "url": "https://www.lefigaro.fr/politique/budget-sebastien-lecornu-durcit-encore-la-copie-et-refuse-de-ceder-a-marine-le-pen-20261210",
+     "date": "2026-12-11T06:57+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Israël : le gouvernement de Gadi Eisenkot veut rétablir la détention administrative pour les colons violents",
+   "resume": "La procédure avait été abolie pour les citoyens israéliens sous le précédent gouvernement. Elle permet à l’armée de maintenir des suspects en détention pendant de longues périodes sans inculpation, tout en poursuivant la collecte de preuves.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Israël : le gouvernement de Gadi Eisenkot veut rétablir la détention administrative pour les colons violents",
+     "url": "https://www.lemonde.fr/international/article/2026/12/11/israel-le-gouvernement-de-gadi-eisenkot-veut-retablir-la-detention-administrative-pour-les-colons-violents_6820712_3210.html",
+     "date": "2026-12-11T14:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Israël : quels changements avec Gadi Eisenkot ?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/le-monde-dans-tous-ses-%C3%A9tats/20261211-isra%C3%ABl-quels-changements-avec-gadi-eisenkot",
+     "date": "2026-12-11T17:31+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: le gouvernement Eisenkot veut rétablir la détention administrative contre les colons violents",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261211-isra%C3%ABl-le-gouvernement-eisenkot-veut-r%C3%A9tablir-la-d%C3%A9tention-administrative-contre-les-colons-violents",
+     "date": "2026-12-11T20:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Israël : les origines marocaines de Gadi Eisenkot, une bonne nouvelle pour le Maroc ?",
+     "url": "https://www.courrierinternational.com/article/diplomatie-israel-les-origines-marocaines-de-gadi-eisenkot-une-bonne-nouvelle-pour-le-maroc_294913",
+     "date": "2026-12-11T17:30+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Punch the monkey dies in Japanese zoo",
+   "resume": "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-11T12:32+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+     "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+     "date": "2026-12-11T10:32+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Punch the monkey dies in Japanese zoo",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
+     "date": "2026-12-11T19:33+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Israël : Quel avenir politique pour Benjamin Netanyahu ?",
+   "resume": "Le 10 décembre, Gadi Eisenkot est devenu le quinzième Premier ministre israélien. Après 19 ans cumulés au pouvoir, Benjamin Netanyahu se retrouve donc évincé du pouvoir. Mais pour combien de temps ? Décryptage avec notre journaliste Ava Luquet.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Israël, Benjamin Nétanyahou quitte le pouvoir",
+     "url": "https://www.franceinfo.fr/monde/israel/israel-benjamin-netanyahou-quitte-le-pouvoir_8325246.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-11T13:40+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Israël : Quel avenir politique pour Benjamin Netanyahu ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-isra%C3%ABl-quel-avenir-politique-pour-benjamin-netanyahu",
+     "date": "2026-12-11T18:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Quel avenir judiciaire pour Benyamin Nétanyahou ?",
+     "url": "https://www.courrierinternational.com/explainer/tout-s-explique-quel-avenir-judiciaire-pour-benyamin-netanyahou_294478",
+     "date": "2026-12-11T16:34+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+   "resume": "Un général de brigade et deux officiers d’active figurent parmi les quatre morts de l’attentat commis vendredi 11 décembre. Le service de sécurité d’Ukraine attribue cet attentat à la Russie.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+     "url": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+     "date": "2026-12-11T18:32+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Attentat terroriste au cœur de Kiev",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/attenta-terroriste-au-c-ur-de-kiev_8325375.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-11T16:00+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "“Des crimes cyniques” : 25 personnes tuées à Zaporijjia, un attentat à la voiture piégée à Kiev",
+     "url": "https://www.courrierinternational.com/article/ukraine-a-kiev-un-attentat-a-la-voiture-piegee-fait-quatre-morts-dont-un-general_294905",
+     "date": "2026-12-11T13:57+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "🔴 Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
+   "resume": "",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+     "date": "2026-12-11T19:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
+     "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
+     "date": "2026-12-11T17:47+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Mondial féminin 2027: la France affrontera l'Islande, la Jamaïque et le Cameroun selon le tirage au sort",
+     "url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort",
+     "date": "2026-12-11T17:40+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "🔴 Ukraine en direct : Donald Trump annonce que Vladimir Poutine a accepté deux trèves pour les fêtes de fin d'année",
+   "resume": "",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté des cessez-le-feu pour les fêtes",
+     "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
+     "date": "2026-12-11T17:54+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Russie propose deux périodes de cessez-le-feu en Ukraine pour les fêtes de fin d'année, et un important échange de prisonniers",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-11T19:08+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 Ukraine en direct : Donald Trump annonce que Vladimir Poutine a accepté deux trèves pour les fêtes de fin d'année",
+     "url": "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine",
+     "date": "2026-12-11T17:19+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Punch, le bébé macaque, qui avait ému le monde entier, est mort : “Il avait 1 an”",
+   "resume": "Né en juillet 2025 dans le zoo d’Ichikawa, à l’est de Tokyo, Punch avait été abandonné par sa mère. Un soigneur lui avait alors offert une peluche d’orang-outan qu’il avait adoptée comme une maman de substitution. Les images du petit orphelin avaient fait le tour du monde.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
+     "date": "2026-12-11T10:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Punch, le petit singe qui avait marqué les réseaux sociaux, est mort",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-punch-le-petit-singe-qui-avait-marqu%C3%A9-les-r%C3%A9seaux-sociaux-est-mort",
+     "date": "2026-12-11T17:10+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Punch, le bébé macaque, qui avait ému le monde entier, est mort : “Il avait 1 an”",
+     "url": "https://www.courrierinternational.com/article/japon-punch-le-bebe-macaque-qui-avait-emu-le-monde-entier-est-mort-il-avait-1-an_294908",
+     "date": "2026-12-11T15:09+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+   "resume": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T22:12+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+     "date": "2026-12-11T06:44+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+     "date": "2026-12-10T22:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Can Gadi Eisenkot deliver political change in Israel?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+     "date": "2026-12-11T20:31+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+   "resume": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Aerial footage shows a heavy police presence, where officers have put up crime scene tape and a number of evidence markers. At least one person was killed and another injured in the shooting at the Milwaukee Islamic Dawah Center, ABC News has report",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+     "date": "2026-12-11T21:04+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Police responding to shooting at Milwaukee Islamic centre in US",
+     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+     "date": "2026-12-11T20:32+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Frappe meurtrière sur un bus en Ukraine",
+   "resume": "En quelques heures, plusieurs villes ukrainiennes, dont Kiev et Zaporijjia, ont été touchées par de nouvelles frappes russes. Ces attaques, qui ont visé des civils et de hauts responsables militaires, ont fait près de trente morts selon le bilan annoncé. Le président ukrainien Volodymyr Zelensky a publié les premières images des dégâts.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Frappe meurtrière sur un bus en Ukraine",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/frappe-meurtriere-sur-un-bus-en-ukraine_8325885.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-11T20:09+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine: une frappe russe à Zaporijjia fait plus d'une vingtaine de morts",
+     "url": "https://www.rfi.fr/fr/europe/20261211-ukraine-une-frappe-russe-%C3%A0-zaporijjia-fait-plus-d-une-vingtaine-de-morts",
+     "date": "2026-12-11T16:52+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+   "resume": "Alors que la défense civile palestinienne fait état de la mort d'une fillette de six ans, l'armée israélienne a déclaré \"ne pas avoir connaissance de [cet] incident\".",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "A Gaza, dix morts dans des bombardements israéliens, au lendemain de l’investiture de Gadi Eisenkot",
+     "url": "https://www.lemonde.fr/international/article/2026/12/11/a-gaza-huit-morts-dans-des-frappes-israeliennes-au-lendemain-de-l-investiture-de-gadi-eisenkot_6820749_3210.html",
+     "date": "2026-12-11T17:37+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+     "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-11T19:45+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-11",
+ "genere_le": "2026-12-11T21:17+00:00",
+ "articles_analyses": 296
+}
