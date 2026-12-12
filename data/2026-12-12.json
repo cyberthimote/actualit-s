@@ -1,0 +1,356 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "L'explosion dévastatrice d'une usine en Serbie fait au moins 11 morts et 1 700 blessés",
+   "resume": "Dans la ville de Baric, en Serbie, une immense explosion a ravagé des centaines d’habitations ce samedi 12 décembre. C’est une usine d’armement et de munitions qui a été touchée, provoquant une intense déflagration. Le bilan évolue, avec au moins 11 morts et plus de 1 700 blessés.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Serbie : les images des violentes explosions qui ont fait 11 morts et plus de 1 600 blessés",
+     "url": "https://www.lemonde.fr/international/video/2026/12/12/serbie-les-images-des-violentes-explosions-qui-ont-fait-11-morts-et-plus-de-1-600-blesses_6821186_3210.html",
+     "date": "2026-12-12T16:27+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+     "date": "2026-12-12T14:33+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "En Serbie, de puissantes déflagrations dans une usine d’explosifs font au moins 11 morts et 1 600 blessés",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html",
+     "date": "2026-12-12T13:34+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'explosion dévastatrice d'une usine en Serbie fait au moins 11 morts et 1 700 blessés",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-12T19:20+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+   "resume": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
+     "date": "2026-12-12T14:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+     "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-12T18:54+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Belgique : le Premier ministre démissionne, faute d'accord sur le budget",
+     "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget",
+     "date": "2026-12-12T14:59+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever",
+     "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
+     "date": "2026-12-12T14:33+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
+   "resume": "A Zaporijia, le bilan s’est alourdi samedi avec 27 personnes tuées après le bombardement d’un car et d’un minibus. Le service d’Etat pour les situations d’urgence fait, en outre, état de 50 blessés.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
+     "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+     "date": "2026-12-12T19:18+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-12T19:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
+     "url": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
+     "date": "2026-12-11T19:01+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+   "resume": "Rentré d’exil samedi 12 décembre, l’artisan de la proclamation d’indépendance unilatérale de 2017 trouve un paysage sociologique et politique très différent de celui qu’il avait laissé, avec un nouveau parti d’extrême droite catalan qui menace Junts, sa formation conservatrice.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+     "date": "2026-12-12T18:33+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Catalogne : Carles Puigdemont au Parlement catalan",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-catalogne-carles-puigdemont-au-parlement-catalan",
+     "date": "2026-12-12T13:16+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Carles Puigdemont de retour en Espagne : pourquoi maintenant ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-carles-puigdemont-de-retour-en-espagne-la-page-a-%C3%A9t%C3%A9-tourn%C3%A9e",
+     "date": "2026-12-12T12:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Espagne: après neuf ans d'exil, l'indépendantiste catalan Carles Puigdemont de retour à Barcelone",
+     "url": "https://www.rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone",
+     "date": "2026-12-12T09:30+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+   "resume": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after 37-year-old Rawya Ab",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-12T12:44+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+     "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+     "date": "2026-12-12T16:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+     "date": "2026-12-12T14:58+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "États-Unis : tirs mortels devant une mosquée de Milwaukee",
+   "resume": "C’est une attaque ciblant la communauté musulmane. Vendredi 11 décembre, à Milwaukee (États-Unis), sur le parking d’un centre islamique, un individu, qui portait une croix gammée sur son gilet pare-balles, a ouvert le feu, tuant un homme et en blessant un autre. Le tireur a été abattu.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Ce que l’on sait de l’attaque armée près d’une mosquée de Milwaukee, aux Etats-Unis",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-de-l-attaque-armee-pres-d-une-mosquee-de-milwaukee-aux-etats-unis_6821161_3210.html",
+     "date": "2026-12-12T12:03+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "États-Unis : tirs mortels devant une mosquée de Milwaukee",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/etats-unis-tirs-mortels-devant-une-mosquee-de-milwaukee_8326644.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-12T15:27+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "États-Unis : une “attaque ciblée” contre une mosquée fait un mort à Milwaukee",
+     "url": "https://www.courrierinternational.com/article/islamophobie-etats-unis-une-attaque-ciblee-contre-une-mosquee-fait-un-mort-a-milwaukee_294957",
+     "date": "2026-12-12T05:06+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "resume": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s f",
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
+     "date": "2026-12-12T03:40+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+     "date": "2026-12-12T11:50+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+     "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+     "date": "2026-12-12T19:16+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "How Canada's Carney and India's Modi are mending ruptured ties",
+   "resume": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html",
+     "date": "2026-12-12T06:51+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "BBC News",
+     "titre": "How Canada's Carney and India's Modi are mending ruptured ties",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-11T23:37+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
+     "url": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
+     "date": "2026-12-12T13:42+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+   "resume": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media. C",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-11T12:32+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+     "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+     "date": "2026-12-11T10:32+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+     "date": "2026-12-12T16:10+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "France",
+   "titre": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+   "resume": "La journaliste s'est lancée dans la course à la présidentielle. Elle réunit ses soutiens à Paris samedi, s'indignant contre \"la disparition du bien commun\".",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+     "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-12T19:54+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
+     "url": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
+     "date": "2026-12-12T18:15+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Trump signs spending bill, averting last-minute government shutdown",
+   "resume": "The stopgap measure will only extend government funding for three months.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Senate passes funding bill to avert US government shutdown",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-12T18:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Trump signs spending bill, averting last-minute government shutdown",
+     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+     "date": "2026-12-12T19:21+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Belgium's prime minister resigns after failed budget negotiations",
+   "resume": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Belgium's prime minister resigns after failed budget negotiations",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-12T19:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+     "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+     "date": "2026-12-12T18:38+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-12",
+ "genere_le": "2026-12-12T19:59+00:00",
+ "articles_analyses": 282
+}
