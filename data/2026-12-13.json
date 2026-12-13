@@ -1,0 +1,398 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+   "resume": "L’usine est spécialisée dans la fabrication d’explosifs à usages militaire et civil. Il est impossible à ce stade « de dire avec certitude s’il s’agit d’un acte de sabotage, d’un accident isolé ou encore d’une erreur humaine », selon les autorités.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+     "date": "2026-12-13T18:36+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+     "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-13T18:39+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "La Serbie entre en deuil national après l'explosion meurtrière",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-la-serbie-entre-en-deuil-national-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
+     "date": "2026-12-13T11:12+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Serbie: après l'explosion de l'usine Prva Iskra, le pays se mobilise pour les sinistrés",
+     "url": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s",
+     "date": "2026-12-13T08:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "France",
+   "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+   "resume": "Dimanche 13 décembre, les adhérents du parti vert ont approuvé à 67 % l’accord de coalition entre leur parti et LFI. « Ce n’est sûrement pas une décision de retrait. On va faire campagne sur une forme différente », a promis la secrétaire nationale, Marine Tondelier.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+     "date": "2026-12-13T18:06+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+     "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-13T13:21+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-13T09:57+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Marine Le Pen et Jean-Luc Mélenchon en déplacement dans les Outre-mer",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-marine-le-pen-et-jean-luc-m%C3%A9lenchon-en-d%C3%A9placement-dans-les-outre-mer",
+     "date": "2026-12-13T10:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+   "resume": "La composition du Collège des cardinaux est suivie avec attention car elle constitue l'un des principaux leviers d'influence d'un pontificat et offre des indications sur les équilibres futurs de l'Église catholique et sur le profil de ceux qui éliront un jour le successeur de Léon XIV.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html",
+     "date": "2026-12-13T11:52+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+     "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-13T15:17+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "L'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape",
+     "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique",
+     "date": "2026-12-13T12:49+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Le pape Léon XIV annonce la nomination de sept nouveaux cardinaux, dont deux archevêques africains",
+     "url": "https://www.rfi.fr/fr/monde/20261213-le-pape-l%C3%A9on-xiv-annonce-la-nomination-de-sept-nouveaux-cardinaux-dont-deux-archev%C3%AAques-africains",
+     "date": "2026-12-13T12:57+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza",
+   "resume": "Nouveau ton pour la diplomatie israélienne. À peine installé au ministère des Affaires étrangères, Yaïr Lapid sonne la fin de la politique de la chaise vide. Lors d'une passation de pouvoir tendue avec son prédécesseur Gideon Sa'ar, le nouveau chef de la diplomatie a annoncé le retour des ambassadeurs israéliens à Madrid et à Dublin, tout en plaidant pour une approche plus pragmatique à Gaza. Il a qualifié de crimine",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Israël, Yaïr Lapid, le nouveau chef de la diplomatie promet une nouvelle approche et déplore les violences en Cisjordanie",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/en-israel-le-nouveau-chef-de-la-diplomatie-promet-une-nouvelle-approche-et-deplore-les-violences-en-cisjordanie_6821378_3210.html",
+     "date": "2026-12-13T12:09+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
+     "url": "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-13T14:11+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Israël : le nouveau chef de la diplomatie veut redorer l'image du pays à l'étranger",
+     "url": "https://www.france24.com/fr/moyen-orient/20261213-isra%C3%ABl-nouveau-chef-diplomatie-veut-redorer-image-pays-%C3%A9tranger-yair-lapid-palestine",
+     "date": "2026-12-13T13:16+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza",
+     "url": "https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza",
+     "date": "2026-12-13T14:26+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "Économie",
+   "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+   "resume": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikhe, très implantée au Canada.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+     "date": "2026-12-12T23:12+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-le-canada-et-l-inde-scellent-leur-r%C3%A9conciliation-avec-un-accord-de-libre-%C3%A9change",
+     "date": "2026-12-13T11:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Le Canada et l'Inde concluent un accord de libre-échange pour doubler leurs échanges commerciaux",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261213-le-canada-et-l-inde-concluent-un-accord-de-libre-%C3%A9change-pour-doubler-leurs-%C3%A9changes-commerciaux",
+     "date": "2026-12-13T07:16+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Accord commercial Inde-Canada, Puigdemont en Espagne, manifestations en Allemagne : les informations de la nuit",
+     "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-accord-commercial-entre-le-canada-et-l-inde-retour-de-puigdemont-en-espagne-manifestations-en-allemagne-les-informations-de-la-nuit_295089",
+     "date": "2026-12-13T04:00+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+   "resume": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "What we know about the deadly Serbia factory blast",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-13T06:34+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-12T19:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Serbia begins three days of mourning after deadly blast at explosives factory",
+     "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+     "date": "2026-12-13T17:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+     "date": "2026-12-13T15:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "France",
+   "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
+   "resume": "Le candidat de droite libérale s'est exprimé devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
+     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
+     "date": "2026-12-13T04:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
+     "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-13T17:56+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
+     "date": "2026-12-13T18:27+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
+     "date": "2026-12-13T17:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, Volodymyr Zelensky demande aux participants de ne pas oublier qui est l’agresseur",
+   "resume": "« Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l’agresseur », écrit le président ukrainien sur les réseaux sociaux, à la veille du sommet du G20, auquel Vladimir Poutine doit participer par visioconférence, selon Donald Trump.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, Volodymyr Zelensky demande aux participants de ne pas oublier qui est l’agresseur",
+     "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html",
+     "date": "2026-12-13T16:20+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-13T14:29+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Sommet du G20 à Miami : qu’est-ce que le “Groupe des vingt” ?",
+     "url": "https://www.courrierinternational.com/explainer/sommet-du-g20-a-miami-qu-est-ce-que-le-groupe-des-vingt_288392",
+     "date": "2026-12-13T12:15+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "France",
+   "titre": "Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à 79 ans",
+   "resume": "Il avait été journaliste puis conseiller aux affaires africaines de son père à l'Elysée, avant d'être condamné dans l'affaire de l'Angolagate.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+     "date": "2026-12-13T00:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à 79 ans",
+     "url": "https://www.franceinfo.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans_8327457.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-13T09:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
+     "url": "https://www.rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort",
+     "date": "2026-12-13T03:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "resume": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s f",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza",
+     "url": "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-13T10:51+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza",
+     "url": "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-13T10:51+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+     "date": "2026-12-12T11:50+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+     "date": "2026-12-13T16:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+   "resume": "L’agression mortelle de ce père de famille, d’origine chinoise, a soulevé un élan de mobilisation dans la communauté asiatique du pays, qui déplore les réactions tardives et jugées un peu faibles des autorités. Beaucoup réclament également une justice plus sévère pour les auteurs du drame, âgés de 12, 17 et 15 ans.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+     "date": "2026-12-13T18:27+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: à New York, l’émotion reste vive après le meurtre du cuisinier chinois Liang Jiecai",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261213-%C3%A9tats-unis-%C3%A0-new-york-l-%C3%A9motion-reste-vive-apr%C3%A8s-le-meurtre-du-cuisinier-chinois-liang-jiecai",
+     "date": "2026-12-13T08:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+   "resume": "La présidente de la Commission européenne s'est entretenue dimanche avec le nouveau Premier ministre israélien.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
+     "date": "2026-12-13T17:55+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+     "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-13T18:03+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-13",
+ "genere_le": "2026-12-13T19:26+00:00",
+ "articles_analyses": 256
+}
