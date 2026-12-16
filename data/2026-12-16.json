@@ -3,72 +3,72 @@
  "items": [
   {
    "id": "s1",
-   "rubrique": "International",
-   "titre": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
-   "resume": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a confirmé qu’il serait représenté lors de la cérémonie. Récit de Nicolas Chamontin.",
+   "rubrique": "France",
+   "titre": "Ce qu'il peut se passer au tribunal pour Marine Le Pen",
+   "resume": "Cour de cassation, constitution, condamnation : le parcours judiciaire de Marine Le Pen n'est pas toujours simple à comprendre.",
    "sources": [
     {
      "media": "Le Monde",
-     "titre": "« La présence du RN à l’hommage à Ginette Kolinka serait une profanation de sa mémoire »",
-     "url": "https://www.lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html",
-     "date": "2026-12-15T17:00+00:00",
+     "titre": "Présidentielle 2027 : Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans l’outre-mer et en Corse",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html",
+     "date": "2026-12-16T07:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne",
+     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html",
+     "date": "2026-12-16T06:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html",
+     "date": "2026-12-16T05:22+00:00",
      "acces": "mixte"
     },
     {
      "media": "franceinfo",
-     "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
-     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D",
-     "date": "2026-12-15T22:42+00:00",
-     "acces": "libre"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Hommage à Ginette Kolinka : le RN persiste... Les Informés du mardi 15 décembre 2026",
-     "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/hommage-a-ginette-kolinka-le-rn-persiste-les-informes-du-mardi-15-decembre-2026_8307726.html#xtor=RSS-3-%5Bpolitique%5D",
-     "date": "2026-12-15T19:35+00:00",
-     "acces": "libre"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
-     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html#xtor=RSS-3-%5Bpolitique%5D",
-     "date": "2026-12-15T22:13+00:00",
+     "titre": "Ce qu'il peut se passer au tribunal pour Marine Le Pen",
+     "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ce-qu-il-peut-se-passer-au-tribunal-pour-marine-le-pen_8331867.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-16T13:00+00:00",
      "acces": "libre"
     }
    ]
   },
   {
    "id": "s2",
-   "rubrique": "International",
-   "titre": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
-   "resume": "Le sommet du G20 organisé près de Miami s’est achevé sur la publication de la \"Déclaration de Doral\", signée par la quasi-totalité des pays membres. Le texte ne mentionne pas la guerre en Ukraine, pourtant largement présente dans les discussions. Les précisions de Matthieu Mabin, envoyé spécial.",
+   "rubrique": "France",
+   "titre": "Hommage national à Ginette Kolinka : le RN, parti de l’outrage à la mémoire",
+   "resume": "Le parti de Marine Le Pen, fondé par d’anciens membres de la Waffen-SS, s’obstine à rejeter la demande de la famille Kolinka que ses représentants ne soient pas présents à la cérémonie aux Invalides, jeudi.",
    "sources": [
     {
      "media": "Le Monde",
-     "titre": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
-     "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
-     "date": "2026-12-15T23:29+00:00",
-     "acces": "mixte"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev",
-     "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html",
-     "date": "2026-12-15T21:22+00:00",
-     "acces": "mixte"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié mon prénom »",
-     "url": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
-     "date": "2026-12-15T20:30+00:00",
+     "titre": "Hommage national à Ginette Kolinka : le RN, parti de l’outrage à la mémoire",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html",
+     "date": "2026-12-16T09:45+00:00",
      "acces": "mixte"
     },
     {
      "media": "franceinfo",
-     "titre": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
-     "url": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-%5Bmonde%5D",
-     "date": "2026-12-15T23:15+00:00",
+     "titre": "Hommage à Ginette Kolinka : le RN qui clame son droit d'être représenté, est mis sous pression",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-16T15:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "ÉDITO. Ginette Kolinka : pourquoi le RN veut-il s'imposer à l'hommage national ?",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/edito-ginette-kolinka-pourquoi-le-rn-veut-il-s-imposer-a-l-hommage-national_8331924.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-16T13:43+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Hommage national à Ginette Kolinka : l'appel d'Emmanuel Macron au Rassemblement national",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-16T09:29+00:00",
      "acces": "libre"
     }
    ]
@@ -76,35 +76,28 @@
   {
    "id": "s3",
    "rubrique": "International",
-   "titre": "Israël et l’Union européenne amorcent-ils un rapprochement ?",
-   "resume": "La cheffe de la diplomatie européenne Kaja Kallas est reçue mardi par le nouveau gouvernement israélien, après une période de fortes tensions entre l’Union européenne et la précédente coalition. Gadi Eisenkot s’est engagé à restaurer l’image d’Israël à l’international et à renouer le dialogue avec ses partenaires. Cette visite peut-elle marquer le début d’un réchauffement entre Israël et l’UE ? Les précisions de Noém",
+   "titre": "Jensen Huang, patron de Nvidia, reconnaît d’autres liaisons",
+   "resume": "Selon “The New York Times”, le directeur général et président du fabricant de puces américain a révélé au moins deux autres aventures extraconjugales avec des femmes étrangères. Elles s’ajoutent à celle qu’il a entretenue avec Alice Huang, soupçonnée d’être une espionne chinoise, qui lui a valu d’être momentanément déchu de son poste. Ce qui laisse une question en suspens : a-t-il menti sous serment devant le Congrès",
    "sources": [
     {
-     "media": "franceinfo",
-     "titre": "L'Union européenne veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
-     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html#xtor=RSS-3-%5Bmonde%5D",
-     "date": "2026-12-15T17:03+00:00",
+     "media": "RFI",
+     "titre": "Le PDG de Nvidia reconnaît d'autres liaisons avec des femmes étrangères, selon le «New York Times»",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-le-pdg-de-nvidia-jensen-huang-reconna%C3%AEt-d-autres-liaisons-avec-des-femmes-%C3%A9trang%C3%A8res-selon-le-new-york-times",
+     "date": "2026-12-16T09:04+00:00",
      "acces": "libre"
     },
     {
-     "media": "franceinfo",
-     "titre": "L'Union européenne donne son feu vert à Tesla pour déployer son système de conduite assistée",
-     "url": "https://www.franceinfo.fr/economie/automobile/l-union-europeenne-autorise-tesla-a-deployer-son-systeme-de-conduite-assistee_8330328.html#xtor=RSS-3-%5Bmonde%5D",
-     "date": "2026-12-15T14:34+00:00",
-     "acces": "libre"
+     "media": "Courrier international",
+     "titre": "Jensen Huang, patron de Nvidia, reconnaît d’autres liaisons",
+     "url": "https://www.courrierinternational.com/article/tech-jensen-huang-patron-de-nvidia-reconnait-d-autres-liaisons_295916",
+     "date": "2026-12-16T12:49+00:00",
+     "acces": "mixte"
     },
     {
-     "media": "franceinfo",
-     "titre": "Conduite assistée : l'Union européenne autorise Tesla à poursuivre son projet de voiture du futur",
-     "url": "https://www.franceinfo.fr/societe/securite-routiere/conduite-assistee-l-union-europeenne-autorise-tesla-a-poursuivre-son-projet-de-voiture-du-futur_8330946.html#xtor=RSS-3-%5Beconomie%5D",
-     "date": "2026-12-15T21:47+00:00",
-     "acces": "libre"
-    },
-    {
-     "media": "France 24",
-     "titre": "Israël et l’Union européenne amorcent-ils un rapprochement ?",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-isra%C3%ABl-et-l-union-europ%C3%A9enne-amorcent-ils-un-rapprochement",
-     "date": "2026-12-15T23:05+00:00",
+     "media": "Al Jazeera",
+     "titre": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+     "date": "2026-12-16T10:50+00:00",
      "acces": "libre"
     }
    ]
@@ -112,35 +105,28 @@
   {
    "id": "s4",
    "rubrique": "International",
-   "titre": "Russia and Ukraine free 1,000 prisoners of war",
-   "resume": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
+   "titre": "EN DIRECT, guerre en Ukraine : Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l’Ukraine",
+   "resume": "« Freyja », le premier intercepteur antibalistique ukraino-européen, était au centre des discussions de la « coalition antibalistique » entre le président français et Volodymyr Zelensky, à Paris, mercredi. Un premier test aura lieu au début de l’année 2027, selon Emmanuel Macron.",
    "sources": [
     {
-     "media": "BBC News",
-     "titre": "Russia and Ukraine begin largest prisoner exchange of the war",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-15T21:32+00:00",
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l’Ukraine",
+     "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-freyja-le-projet-de-systeme-antimissile-sera-au-centre-des-discussions-de-la-coalition-antibalistique-entre-emmanuel-macron-et-volodymyr-zelensky-a-paris_6821338_3210.html",
+     "date": "2026-12-16T12:37+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-16T15:23+00:00",
      "acces": "libre"
     },
     {
-     "media": "BBC News",
-     "titre": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-     "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-15T17:42+00:00",
-     "acces": "libre"
-    },
-    {
-     "media": "The Guardian",
-     "titre": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-     "date": "2026-12-16T00:01+00:00",
-     "acces": "libre"
-    },
-    {
-     "media": "Al Jazeera",
-     "titre": "Russia and Ukraine free 1,000 prisoners of war",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-     "date": "2026-12-15T19:58+00:00",
+     "media": "RFI",
+     "titre": "La France appelle «tous ceux qui peuvent» à livrer des intercepteurs balistiques à l'Ukraine",
+     "url": "https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
+     "date": "2026-12-16T14:12+00:00",
      "acces": "libre"
     }
    ]
@@ -148,28 +134,21 @@
   {
    "id": "s5",
    "rubrique": "International",
-   "titre": "A peine arrivé au pouvoir en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce la création d'un service chargé de la \"remigration\"",
-   "resume": "Le chef de file de l'AfD a également annoncé d'autres mesures marquant un tournant radical dans la politique migratoire de cette région.",
+   "titre": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+   "resume": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape ",
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "« 1933 ! » : le discours d’Ulrich Siegmund interrompu en Allemagne",
-     "url": "https://www.lemonde.fr/international/video/2026/12/15/1933-le-discours-d-ulrich-siegmund-interrompu-en-allemagne_6821893_3210.html",
-     "date": "2026-12-15T17:39+00:00",
-     "acces": "mixte"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "A peine arrivé au pouvoir en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce la création d'un service chargé de la \"remigration\"",
-     "url": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html#xtor=RSS-3-%5Bmonde%5D",
-     "date": "2026-12-15T14:16+00:00",
+     "media": "BBC News",
+     "titre": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-16T15:24+00:00",
      "acces": "libre"
     },
     {
-     "media": "RFI",
-     "titre": "Allemagne: l'extrême droite crée un service chargé de la «remigration» en Saxe-Anhalt",
-     "url": "https://www.rfi.fr/fr/europe/20261215-allemagne-l-extr%C3%AAme-droite-cr%C3%A9e-un-service-charg%C3%A9-de-la-remigration-en-saxe-anhalt",
-     "date": "2026-12-15T13:33+00:00",
+     "media": "The Guardian",
+     "titre": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+     "date": "2026-12-16T15:25+00:00",
      "acces": "libre"
     }
    ]
@@ -177,21 +156,28 @@
   {
    "id": "s6",
    "rubrique": "International",
-   "titre": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
-   "resume": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed Minnesota prosecutors have charged a federal agent with second-degree murder in the death of Alex Pretti , a Minneapolis nurse who was shot and killed nearly a year ago on the streets of Minneapolis. The Hennepin county attorney, Mary Moriarty, filed the charges on Tuesday against Jesus Ochoa, a federal Cust",
+   "titre": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
+   "resume": "La ville d’Amagasaki a décidé, mardi 15 décembre, de faire appel de la décision inédite, prononcée début décembre, qui l’obligeait à reconnaître le certificat de mariage de la Japonaise Rei Watanabe-Prosper et la Française Coralie Watanabe-Prosper.",
    "sources": [
     {
-     "media": "The Guardian",
-     "titre": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
-     "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
-     "date": "2026-12-15T22:18+00:00",
+     "media": "Le Monde",
+     "titre": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
+     "date": "2026-12-16T15:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le Japon supprime pour deux ans la TVA alimentaire",
+     "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-16T12:19+00:00",
      "acces": "libre"
     },
     {
-     "media": "Al Jazeera",
-     "titre": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-     "date": "2026-12-15T22:03+00:00",
+     "media": "franceinfo",
+     "titre": "Le Japon supprime pour deux ans la TVA alimentaire",
+     "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-16T12:19+00:00",
      "acces": "libre"
     }
    ]
@@ -199,21 +185,21 @@
   {
    "id": "s7",
    "rubrique": "International",
-   "titre": "Au G20, les États-Unis s’opposent à une régulation mondiale de l’intelligence artificielle",
-   "resume": "Au deuxième jour du sommet du G20 à Miami, les divergences sur l’intelligence artificielle occupent une place centrale. Donald Trump s’oppose à l’idée d’une régulation mondiale de l’IA, à rebours de plusieurs partenaires qui plaident pour un cadre commun. Quels enjeux économiques et stratégiques derrière ce désaccord ? Analyse avec Isabelle Méjean, économiste, professeure à Sciences Po et conseillère scientifique à l",
+   "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+   "resume": "Stephen Yaxley-Lennon, alias Tommy Robinson, l’un des militants d’extrême droite les plus influents en Europe, avait été à la source des émeutes islamophobes d’août 2024 qui avait secoué le Royaume-Uni.",
    "sources": [
     {
-     "media": "franceinfo",
-     "titre": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
-     "url": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html#xtor=RSS-3-%5Bmonde%5D",
-     "date": "2026-12-15T17:05+00:00",
-     "acces": "libre"
+     "media": "Le Monde",
+     "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
+     "date": "2026-12-16T14:22+00:00",
+     "acces": "mixte"
     },
     {
-     "media": "France 24",
-     "titre": "Au G20, les États-Unis s’opposent à une régulation mondiale de l’intelligence artificielle",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-au-g20-les-%C3%A9tats-unis-s-opposent-%C3%A0-une-r%C3%A9gulation-mondiale-de-l-intelligence-artificielle",
-     "date": "2026-12-15T22:02+00:00",
+     "media": "RFI",
+     "titre": "Royaume-Uni: la figure de l’extrême droite britannique Tommy Robinson condamnée à un an de prison avec sursis",
+     "url": "https://www.rfi.fr/fr/europe/20261216-royaume-uni-la-figure-de-l-extr%C3%AAme-droite-britannique-tommy-robinson-condamn%C3%A9e-%C3%A0-un-an-de-prison-avec-sursis",
+     "date": "2026-12-16T13:05+00:00",
      "acces": "libre"
     }
    ]
@@ -221,21 +207,21 @@
   {
    "id": "s8",
    "rubrique": "International",
-   "titre": "Lana Nusseibeh, la candidate qui divise l'ONU",
-   "resume": "Soutenue par Moscou et Washington, Lana Nusseibeh est devenue en quelques semaines la favorite de la course à la succession d'Antonio Guterres en tant que secrétaire générale des Nations unies. Mais le rôle des Émirats arabes unis au Soudan suscite la controverse et pénalise sa candidature. La France et le Royaume-Uni finiront-ils par céder aux pressions exercées par les États-Unis dans ce dossier ?",
+   "titre": "L'UE trouve un accord sur les quotas de pêche pour 2027, avec une diminution de la sole",
+   "resume": "Les pays de l'Union européenne ont trouvé un accord dans la nuit de mardi à mercredi sur les quotas de pêche en 2027, avec une baisse des captures de soles dans le golfe de Gascogne, mais inférieure à ce que proposait Bruxelles.",
    "sources": [
     {
-     "media": "RFI",
-     "titre": "Lana Nusseibeh, la candidate qui divise l'ONU",
-     "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261215-lana-nusseibeh-la-candidate-qui-divise-l-onu",
-     "date": "2026-12-15T19:23+00:00",
-     "acces": "libre"
+     "media": "Le Monde",
+     "titre": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+     "date": "2026-12-16T09:46+00:00",
+     "acces": "mixte"
     },
     {
-     "media": "The Guardian",
-     "titre": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
-     "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
-     "date": "2026-12-14T14:00+00:00",
+     "media": "RFI",
+     "titre": "L'UE trouve un accord sur les quotas de pêche pour 2027, avec une diminution de la sole",
+     "url": "https://www.rfi.fr/fr/europe/20261216-l-ue-trouve-un-accord-sur-les-quotas-de-p%C3%AAche-pour-2027-avec-une-diminution-de-la-sole",
+     "date": "2026-12-16T12:34+00:00",
      "acces": "libre"
     }
    ]
@@ -243,100 +229,86 @@
   {
    "id": "s9",
    "rubrique": "International",
-   "titre": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-   "resume": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+   "titre": "En Grèce, le Premier ministre défie l’opposition, mais “son temps est compté”",
+   "resume": "Accusé d’être responsable d’un immense scandale d’espionnage, à la tête d’un gouvernement empêtré dans des affaires de corruption, le Premier ministre conservateur grec, Kyriakos Mitsotakis, a repoussé l’hypothèse d’élections anticipées. Pour le quotidien d’opposition “Efsyn”, il s’enfonce dans la crise et entraîne le pays avec lui.",
    "sources": [
     {
-     "media": "BBC News",
-     "titre": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-     "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-15T18:22+00:00",
-     "acces": "libre"
+     "media": "Le Monde",
+     "titre": "En Grèce, le « Predatorgate » met le premier ministre conservateur sous pression",
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/un-watergate-grec-met-le-premier-ministre-conservateur-sous-pression-a-quelques-mois-des-elections_6822167_3210.html",
+     "date": "2026-12-16T08:58+00:00",
+     "acces": "mixte"
     },
     {
-     "media": "Al Jazeera",
-     "titre": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-     "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-     "date": "2026-12-15T19:10+00:00",
-     "acces": "libre"
+     "media": "Courrier international",
+     "titre": "En Grèce, le Premier ministre défie l’opposition, mais “son temps est compté”",
+     "url": "https://www.courrierinternational.com/une/une-du-jour-en-grece-le-premier-ministre-defie-l-opposition-mais-son-temps-est-compte_295927",
+     "date": "2026-12-16T11:05+00:00",
+     "acces": "mixte"
     }
    ]
   },
   {
    "id": "s10",
-   "rubrique": "Économie",
-   "titre": "Takata : un accord d'indemnisation avec Stellantis",
-   "resume": "Un accord a été conclu entre Que Choisir Ensemble et Stellantis pour indemniser les automobilistes qui ont vu leur véhicule équipé d'airbags Takata immobilisé. Les propriétaires ou locataires à longue durée, dont le véhicule a été bloqué plus de 15 jours, pourront déposer une demande à partir du 27 janvier sur une plateforme en ligne. L'indemnisation sera comprise entre 120 et 580 € par mois d'immobilisation.",
+   "rubrique": "International",
+   "titre": "“Avengers. Doomsday” : la lente ascension des super-héroïnes Marvel",
+   "resume": "Sept ans après “Avengers : Endgame”, les super-héros re-re-reviennent dans “Avengers : Doomsday”. Et si la franchise Marvel a considérablement étoffé son trombinoscope avec des super-héroïnes très stylées, “la distribution des personnages principaux, elle, peine à évoluer”, déplore le site espagnol “Artículo 14”.",
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "Airbags Takata : tout ce que vous devez savoir sur l’indemnisation du « stop drive »",
-     "url": "https://www.lemonde.fr/argent/article/2026/12/15/airbags-takata-tout-ce-que-vous-devez-savoir-sur-l-indemnisation-du-stop-drive_6821836_1657007.html",
-     "date": "2026-12-15T12:45+00:00",
+     "media": "Courrier international",
+     "titre": "“Avengers. Doomsday” : la lente ascension des super-héroïnes Marvel",
+     "url": "https://www.courrierinternational.com/stories/cinema-avengers-doomsday-la-lente-ascension-des-super-heroines-marvel_295405",
+     "date": "2026-12-16T08:42+00:00",
      "acces": "mixte"
     },
     {
-     "media": "franceinfo",
-     "titre": "Takata : un accord d'indemnisation avec Stellantis",
-     "url": "https://www.franceinfo.fr/economie/automobile/airbags-takata/takata-un-accord-d-indemnisation-avec-stellantis_8330709.html#xtor=RSS-3-%5Beconomie%5D",
-     "date": "2026-12-15T18:05+00:00",
+     "media": "BBC News",
+     "titre": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+     "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-16T04:54+00:00",
      "acces": "libre"
     }
    ]
   },
   {
    "id": "s11",
-   "rubrique": "France",
-   "titre": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
-   "resume": "La décision, entérinée le 15 décembre par le bureau de l’AMF, avait été annoncée lors du congrès de novembre. Les opposants de celui qui est aussi candidat à la présidentielle réclamaient sa mise en retrait de l’association pendant la campagne, dénonçant un « mélange des genres ».",
+   "rubrique": "International",
+   "titre": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
+   "resume": "Alors que s’achève le sommet du G20 en Floride, largement dominé par la question ukrainienne, Donald Trump a dit penser que Vladimir Poutine “veut un accord” sur l’Ukraine, tout en exprimant des doutes sur la volonté de Volodymyr Zelensky d’y parvenir.",
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
-     "date": "2026-12-15T16:53+00:00",
-     "acces": "mixte"
+     "media": "franceinfo",
+     "titre": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
+     "url": "https://www.franceinfo.fr/monde/g20/au-g20-donald-trump-estime-que-vladimir-poutine-veut-un-accord-mais-doute-de-volodymyr-zelensky_8331474.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-16T07:34+00:00",
+     "acces": "libre"
     },
     {
-     "media": "Le Figaro",
-     "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
-     "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
-     "date": "2026-12-15T16:21+00:00",
-     "acces": "mixte"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
-     "date": "2026-12-15T05:00+00:00",
-     "acces": "mixte"
+     "media": "RFI",
+     "titre": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
+     "url": "https://www.rfi.fr/fr/monde/20261216-au-g20-de-miami-donald-trump-%C3%A9pargne-poutine-et-accentue-la-pression-sur-zelensky",
+     "date": "2026-12-16T06:42+00:00",
+     "acces": "libre"
     }
    ]
   },
   {
    "id": "s12",
    "rubrique": "International",
-   "titre": "AstraZeneca s’offre Rhythm et ses promesses contre l’obésité pour 11,2 milliards de dollars",
-   "resume": "En s’offrant la biotech américaine, le géant britannique de l’industrie pharmaceutique fait le pari des traitements expérimentaux contre certaines maladies rares pour diversifier ses activités hors du domaine de l’oncologie.",
+   "titre": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+   "resume": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the ",
    "sources": [
     {
-     "media": "Le Monde",
-     "titre": "AstraZeneca rachète le spécialiste de l’obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/15/astrazeneca-rachete-le-specialiste-de-l-obesite-rhythm-pour-plus-de-10-milliards-de-dollars_6821808_3234.html",
-     "date": "2026-12-15T09:24+00:00",
-     "acces": "mixte"
-    },
-    {
-     "media": "Courrier international",
-     "titre": "AstraZeneca s’offre Rhythm et ses promesses contre l’obésité pour 11,2 milliards de dollars",
-     "url": "https://www.courrierinternational.com/article/industrie-astrazeneca-s-offre-rhythm-et-ses-promesses-contre-l-obesite-pour-11-2-milliards-de-dollars_295752",
-     "date": "2026-12-15T13:15+00:00",
-     "acces": "mixte"
+     "media": "The Guardian",
+     "titre": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+     "date": "2026-12-16T15:27+00:00",
+     "acces": "libre"
     }
    ]
   }
  ],
  "date": "2026-12-16",
- "genere_le": "2026-12-16T00:40+00:00",
- "articles_analyses": 281
+ "genere_le": "2026-12-16T15:34+00:00",
+ "articles_analyses": 266
 }
