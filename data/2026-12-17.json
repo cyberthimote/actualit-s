@@ -1,0 +1,321 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Trump defends decision to veto Epstein bill",
+   "resume": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+     "date": "2026-12-17T05:32+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l'affaire Epstein",
+     "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-17T06:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Trump met son veto à une loi exigeant la publication de documents liés à Epstein",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+     "date": "2026-12-17T05:58+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
+     "date": "2026-12-17T06:10+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
+   "resume": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau décédée à 101 ans. L'un de ses petits-fils a expliqué qu'il ne s'y rendrait pas. \"Je trouve très dur d'aller à ce point contre la mémoire et la volonté de ma grand-mère\", explique-t-il, face à la présence du RN. Nous parlons de cet hommage à venir avec notre envoyé spécial David Gi",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN, annonce l’Elysée",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+     "date": "2026-12-16T16:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Hommage national à Ginette Kolinka : \" Je ne suis pas sûr que LFI ait tellement plus sa place\" que le RN, estime Jean-François Copé",
+     "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-jeudi-17-decembre-2026_8302278.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-17T09:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le \"8h30 franceinfo\" d'Éric Dupond-Moretti",
+     "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-17T08:54+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "REPORTAGE. \"Le RN n'a pas sa place\" : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national rendu à Ginette Kolinka",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-17T07:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "L'Argentine suspend les primaires pour la présidentielle de 2027, comme voulu par Javier Milei",
+   "resume": "La suspension des primaires ne vaut que pour 2027, quand le prochain président sera élu et le Parlement partiellement renouvelé.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« On l’évoque comme un fantôme » : la grave crise économique de 2001 hante l’Argentine de Javier Milei",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/le-souvenir-douloureux-de-la-crise-economique-de-2001-hante-l-argentine-de-javier-milei_6822424_3210.html",
+     "date": "2026-12-17T02:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'Argentine suspend les primaires pour la présidentielle de 2027, comme voulu par Javier Milei",
+     "url": "https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-17T10:43+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: qui pour tourner la page Macron?",
+     "url": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
+     "date": "2026-12-17T06:41+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "resume": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-17T04:43+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "date": "2026-12-16T20:19+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+     "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+     "date": "2026-12-17T10:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "France: Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+   "resume": "La Russe Xenia Fedorova, ancienne chroniqueuse pro-Kremlin de la chaîne CNews, est visée par une enquête préliminaire pour ne pas s'être inscrite au répertoire de l'influence étrangère, a indiqué jeudi 17 décembre le parquet de Paris, confirmant une information du journal Le Monde.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+     "url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-17T05:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d'influence étrangère",
+     "url": "https://www.france24.com/fr/france/20261217-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re",
+     "date": "2026-12-17T07:29+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+     "url": "https://www.rfi.fr/fr/europe/20261217-france-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re",
+     "date": "2026-12-17T07:51+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+   "resume": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict v",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+     "date": "2026-12-17T10:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Philippine Senate votes to impeach VP Sarah Duterte",
+     "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+     "date": "2026-12-17T09:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
+   "resume": "Le Sénat philippin a voté, jeudi 17 décembre, en faveur de la destitution et de l'inéligibilité de la vice-présidente, Sara Duterte, anéantissant ses espoirs pour la présidentielle de 2028. Jugée coupable d'enrichissement inexpliqué à l'issue d'un procès qu'elle a dénoncé comme politique, la fille de l'ancien président Rodrigo Duterte va devoir céder sa place dans un nouvel épisode de la lutte sans merci entre les dy",
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte",
+     "date": "2026-12-17T10:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Philippines votes to impeach Vice President Sara Duterte",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+     "date": "2026-12-17T09:35+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
+   "resume": "L'opérateur européen de satellites de communication a annoncé début décembre le lancement d'une trentaine de satellites. Les premiers déployés dans le cadre du renouvellement de OneWeb, son offre de connexion internet.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
+     "url": "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-17T10:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Pourquoi les pessimistes sont les véritables optimistes",
+     "url": "https://www.courrierinternational.com/article/la-pilule-philosophique-pourquoi-les-pessimistes-sont-les-veritables-optimistes_223212_1",
+     "date": "2026-12-17T08:43+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+   "resume": "Les 27 ont fait un pas supplémentaire dans le très long processus qui pourrait conduire, à terme, à une adhésion de l'Ukraine à l'UE.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+     "date": "2026-12-17T04:39+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-17T10:26+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE",
+   "resume": "L’enquête porte sur des soupçons de « fraude au détriment du budget général de l’Union européenne, un détournement de fonds publics et des faits de faux », a précisé dans un communiqué le parquet européen.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
+     "date": "2026-12-17T09:36+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "Espagne: le siège du parti Vox perquisitionné dans une enquête sur des soupçons de fraude",
+     "url": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude",
+     "date": "2026-12-17T09:36+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "Économie",
+   "titre": "La mairie de Paris héberge en urgence plus de 200 sans-abri à la Halle des Blancs Manteaux",
+   "resume": "Au total, près de 300 personnes, essentiellement des familles migrantes, ont été mises à l'abri mercredi soir.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html",
+     "date": "2026-12-16T22:02+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La mairie de Paris héberge en urgence plus de 200 sans-abri à la Halle des Blancs Manteaux",
+     "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/la-mairie-de-paris-heberge-en-urgence-plus-de-200-sans-abri-a-la-halle-des-blancs-manteaux_8332926.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-17T08:29+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "US House rejects $1.15 trillion defence bill for third time",
+   "resume": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+     "date": "2026-12-17T05:24+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "US House rejects $1.15 trillion defence bill for third time",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+     "date": "2026-12-17T08:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-17",
+ "genere_le": "2026-12-17T11:12+00:00",
+ "articles_analyses": 285
+}
