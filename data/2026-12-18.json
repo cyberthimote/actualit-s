@@ -1,0 +1,321 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Affaire Epstein : le Congrès inflige à Trump un “désaveu cinglant” en passant outre son veto",
+   "resume": "La Chambre des représentants et le Sénat, tous deux contrôlés par les ‌républicains, ont décidé jeudi à une majorité écrasante d’outrepasser le veto présidentiel opposé la veille à un projet de loi exigeant plus de transparence dans l’affaire Epstein. Un “camouflet retentissant” qui confirme qu’une “rébellion républicaine” gagne Washington, note la presse américaine.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Affaire Epstein : le Congrès américain vote à la quasi-unanimité pour annuler le veto de Donald Trump sur une loi exigeant plus de transparence",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html",
+     "date": "2026-12-17T16:27+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et en imposant plus de transparence",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html",
+     "date": "2026-12-18T04:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "VIDEO Affaire Epstein : les députés s’opposent au veto de Donald Trump",
+     "url": "https://www.lemonde.fr/international/video/2026/12/17/affaire-epstein-la-chambre-des-representants-s-est-opposee-au-veto-de-donald-trump_6822613_3210.html",
+     "date": "2026-12-17T18:50+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Affaire Epstein : camouflet pour Trump, le Congrès contourne son veto pour obtenir de nouveaux dossiers",
+     "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/affaire-epstein-camouflet-pour-trump-le-congres-contourne-son-veto-pour-obtenir-de-nouveaux-dossiers_8334594.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-18T06:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+   "resume": "Le pont reliant la Russie à la péninsule de Crimée annexée par Moscou en 2014 a de nouveau été pris pour cible par une attaque ukrainienne, a annoncé vendredi 18 décembre le chef des autorités locales nommé par Moscou. Inauguré en 2018, cet ouvrage constitue à la fois un symbole de l'annexion de la péninsule et une importante voie d'approvisionnement de celle-ci.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée",
+     "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
+     "date": "2026-12-18T07:24+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Une influenceuse chasse fait polémique en Ukraine",
+     "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/une-influenceuse-chasse-fait-polemique-en-ukraine_8333859.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-18T06:00+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue",
+     "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+     "date": "2026-12-18T07:06+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+     "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
+     "date": "2026-12-18T07:37+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "resume": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18T09:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "date": "2026-12-18T10:34+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Ukraine strikes key bridge that connects Russia with Crimea",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+     "date": "2026-12-18T10:34+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "France",
+   "titre": "« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »",
+   "resume": "Une cérémonie aux Invalides avec 200 jeunes a salué la survivante de la Shoah au sourire lumineux, morte le 9 décembre, après un inlassable travail de mémoire.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html",
+     "date": "2026-12-18T04:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Hommage national à Ginette Kolinka : le RN rattrapé par son passé",
+     "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+     "date": "2026-12-17T17:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "« Une voix contre l’oubli » : aux Invalides, la France a rendu hommage à Ginette Kolinka en présence du RN",
+     "url": "https://www.lefigaro.fr/politique/une-voix-contre-l-oubli-aux-invalides-la-france-a-rendu-hommage-a-ginette-kolinka-en-presence-du-rn-20261217",
+     "date": "2026-12-17T17:27+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+   "resume": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la communauté juive.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
+     "date": "2026-12-18T02:38+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme",
+     "date": "2026-12-18T03:16+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Australie: après l’attentat de Sydney, l’enquête pointe un raté dans l’octroi d’un permis de port d’armes",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261218-australie-apr%C3%A8s-l-attentat-de-sydney-l-enqu%C3%AAte-pointe-un-rat%C3%A9-dans-l-octroi-d-un-permis-de-port-d-armes",
+     "date": "2026-12-18T02:21+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Intérim en vue à la tête de l'ONU, qui peine à trouver son nouveau secrétaire général",
+   "resume": "Un onzième vote organisé cette semaine au sein du Conseil de sécurité des Nations unies n'a pas permis à cette instance de s'entendre sur un candidat pour succéder à Antonio Guterres. Le temps presse pourtant, puisque son mandat de dix ans en tant que secrétaire général s’achève à la fin du mois. Les sept candidats encore en lice ne parviennent pas à obtenir le soutien nécessaire.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "L'ONU peine à trouver un successeur à António Guterres",
+     "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/l-onu-peine-a-trouver-un-successeur-a-antonio-guterres_8313519.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-18T06:45+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Intérim en vue à la tête de l'ONU, qui peine à trouver son nouveau secrétaire général",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-interim-nations-unies-onu-successeur-antonio-guterres-impasse",
+     "date": "2026-12-18T10:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "Économie",
+   "titre": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
+   "resume": "La dette de la France, qui s'est fortement creusée depuis la pandémie de Covid-19, s'établissait à 100% du PIB en 2020.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La dette française frôle 120 % du PIB, un nouveau record historique",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
+     "date": "2026-12-18T07:57+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
+     "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-dette-publique-a-atteint-a-119-6-du-pib-a-la-fin-du-troisieme-trimestre-un-nouveau-record_8334813.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-18T10:20+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "resume": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18T09:47+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Expert picks apart Trump’s defence of Epstein files veto",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+     "date": "2026-12-18T07:54+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Le chanteur et compositeur William Sheller est mort à 80 ans",
+   "resume": "Le chanteur et compositeur William Sheller, artiste prolifique des années 1970 et 1980 avec des titres comme \"Rock'n'Dollars\" et \"Un Homme heureux\", est décédé jeudi dans son sommeil, à l'âge de 80 ans.",
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Le chanteur et compositeur William Sheller est mort à 80 ans",
+     "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans",
+     "date": "2026-12-18T09:23+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Le chanteur et compositeur français William Sheller est mort à l'âge de 80 ans",
+     "url": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans",
+     "date": "2026-12-18T08:54+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+   "resume": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18T07:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+     "date": "2026-12-18T08:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Royaume-Uni : le plan d'Andy Burnham sur le grill",
+   "resume": "À la une de la presse vendredi : un plan sur dix ans présenté par le Premier ministre britannique Andy Burnham, un hommage national rendu à Ginette Kolinka, rescapée d'Auschwitz, et le projet de compte en banque caché du président de la FIFA Gianni Infantino.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Royaume-Uni : le « plan à dix ans » d’Andy Burnham, entre choc constitutionnel et amélioration de la vie quotidienne",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html",
+     "date": "2026-12-17T19:40+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Royaume-Uni : le plan d'Andy Burnham sur le grill",
+     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261218-royaume-uni-le-plan-d-andy-burnham-sur-le-grill",
+     "date": "2026-12-18T08:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Japan hikes interest rates to highest level since 1995",
+   "resume": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18T08:12+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Japan hikes interest rates to highest level since 1995",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+     "date": "2026-12-18T08:44+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-18",
+ "genere_le": "2026-12-18T10:44+00:00",
+ "articles_analyses": 274
+}
