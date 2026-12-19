@@ -1,0 +1,342 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "À la Une: Luigi Mangione condamné à 35 ans de prison par la justice américaine",
+   "resume": "",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+     "date": "2026-12-18T21:55+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
+     "date": "2026-12-18T22:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "À la Une: Luigi Mangione condamné à 35 ans de prison par la justice américaine",
+     "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261219-%C3%A0-la-une-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-par-la-justice-am%C3%A9ricaine",
+     "date": "2026-12-19T08:35+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Luigi Mangione écope de 35 ans de prison pour le meurtre d’un patron d’assurance-santé",
+     "url": "https://www.courrierinternational.com/article/etats-unis-luigi-mangione-ecope-de-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante_296508",
+     "date": "2026-12-19T05:03+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "Économie",
+   "titre": "Ce qui change pour les entreprises dans le budget 2027",
+   "resume": "Si les très grandes entreprises, les concessionnaires d'autoroutes ou encore Canal+ voient leur fiscalité alourdie, les patrons et les industriels de l'agroalimentaire ont obtenu d'importants assouplissements.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+     "date": "2026-12-19T00:57+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
+     "date": "2026-12-18T20:23+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ce qui change pour les entreprises dans le budget 2027",
+     "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-19T07:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "France : dans l'attente de l'adoption définitive du budget de l'État",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
+     "date": "2026-12-18T16:49+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "En Ukraine, les raves pour survivre à la guerre",
+   "resume": "À Kiev, Kharkiv, et dans de nombreuses autres villes ukrainiennes, les soirées techno font le plein malgré les bombardements russes et les alertes aériennes incessantes. Si les pistes de danse s'animent désormais dès l'après-midi plutôt que la nuit en raison du couvre-feu, l’esprit rave reste intact. Soldats en permission et civils tentent d’oublier, l’espace de quelques heures, une guerre qui s'éternise.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
+     "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
+     "date": "2026-12-19T07:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort",
+     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html",
+     "date": "2026-12-19T05:41+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Ukraine, les raves pour survivre à la guerre",
+     "url": "https://www.france24.com/fr/europe/20261219-ukraine-guerre-raves-techno-kiev-kharkiv",
+     "date": "2026-12-19T08:26+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Ukraine: des adolescentes manipulées par la Russie pour tuer des soldats ukraniens",
+     "url": "https://www.rfi.fr/fr/europe/20261219-adolescentes-manipul%C3%A9es-par-la-russie-pour-tuer-des-soldats-ukraniensdol",
+     "date": "2026-12-19T09:21+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+   "resume": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywood Reporter ».",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+     "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+     "date": "2026-12-19T08:24+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'avant-première officielle de \"Dune 3\" annulée en Chine, après une polémique autour d'un costume inspiré du dalaï-lama",
+     "url": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-19T07:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
+     "date": "2026-12-19T08:06+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "France",
+   "titre": "Hamza la Douane à l'Elysée ?",
+   "resume": "Vous voulez un stage ? Suffit de croiser Emmanuel Macron dans la rue. Hamza la douane, connu pour avoir arrosé les passants cet été pourrait bien avoir un stage à l’Élysée... On t’explique.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Emmanuel Macron a-t-il promis un stage à Hamza « la douane » ? L’Elysée répond à la polémique et assure que l’adolescent, connu des réseaux sociaux, n’a « aucun passe-droit »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/18/emmanuel-macron-a-t-il-promis-un-stage-a-hamza-la-douane-l-elysee-repond-a-la-polemique-et-assure-que-l-adolescent-connu-des-reseaux-sociaux-n-a-aucun-passe-droit_6822894_823448.html",
+     "date": "2026-12-18T20:48+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Hamza la Douane à l'Elysée ?",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/hamza-la-douane-a-l-elysee_8335191.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-18T14:09+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "« Personne n’ose lui parler » : Hamza « la Douane » à l’Élysée, un psychodrame qui divise jusque dans l’entourage d’Emmanuel Macron",
+     "url": "https://www.lefigaro.fr/politique/personne-n-ose-lui-parler-hamza-la-douane-a-l-elysee-un-psychodrame-qui-divise-jusque-dans-l-entourage-d-emmanuel-macron-20261218",
+     "date": "2026-12-18T18:02+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Guillaume Tabard : « Rencontre entre Emmanuel Macron et Hamza “la Douane”, la fonction présidentielle humiliée »",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-rencontre-entre-emmanuel-macron-et-hamza-la-douane-la-fonction-presidentielle-humiliee-20261218",
+     "date": "2026-12-18T17:45+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "Économie",
+   "titre": "Les budgets de l'État et de la Sécurité sociale pour 2027 définitivement adoptés",
+   "resume": "Le marathon budgétaire est terminé. Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés, vendredi 18 décembre, après l'examen des dernières motions de censure déposées par la gauche.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
+     "date": "2026-12-19T05:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale, retrouvez l’actualité politique du vendredi 18 décembre",
+     "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+     "date": "2026-12-18T20:26+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les budgets de l'État et de la Sécurité sociale pour 2027 définitivement adoptés",
+     "url": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-19T09:49+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "Économie",
+   "titre": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+   "resume": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+     "date": "2026-12-19T09:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Un vol d'Air France reliant Paris à Miami a atterri en urgence en Islande \"à la suite du déclenchement d'une alarme en soute\"",
+     "url": "https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande-a-la-suite-du-declenchement-d-une-alarme-en-soute_8336226.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-19T07:16+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "resume": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+     "date": "2026-12-19T01:17+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Trump threatens to pull US troops from South Korea over trade deficit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+     "date": "2026-12-19T08:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
+   "resume": "Le département d'Etat américain a confirmé 13 ventes d'armes à quatre pays, dont Israël, mais sans préciser le montant de chaque vente, révélé par le \"New York Times\" et une sénatrice démocrate.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "L’administration Trump approuve la vente d’armes à Israël pour près de 7 milliards de dollars",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html",
+     "date": "2026-12-19T04:42+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
+     "url": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-19T08:46+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Chinese premiere of Dune: Part Three cancelled",
+   "resume": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Chinese premiere of Dune: Part Three cancelled",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-19T08:04+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+     "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+     "date": "2026-12-18T19:13+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "France",
+   "titre": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+   "resume": "L'essentiel de ses revenus provient de ses indemnités présidentielles.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+     "date": "2026-12-19T05:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-19T08:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "resume": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-19T05:13+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "date": "2026-12-18T13:22+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-19",
+ "genere_le": "2026-12-19T10:15+00:00",
+ "articles_analyses": 276
+}
