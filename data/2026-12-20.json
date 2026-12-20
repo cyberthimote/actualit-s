@@ -1,0 +1,335 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le \"New York Times\"",
+   "resume": "La Serbie entretient historiquement de bonnes relations avec la Russie, qui l'a toutefois accusée l'an dernier de vendre des munitions à l'Ukraine.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+     "date": "2026-12-19T19:50+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Explosion dans une usine en Serbie : le renseignement américain pointe la Russie, selon le \"New York Times\"",
+     "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-20T06:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Explosion meurtrière en Serbie : le renseignement américain soupçonne une implication russe",
+     "url": "https://www.france24.com/fr/europe/20261220-le-renseignement-am%C3%A9ricain-soup%C3%A7onne-moscou-derri%C3%A8re-l-explosion-meurtri%C3%A8re-en-serbie",
+     "date": "2026-12-20T04:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
+     "url": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times",
+     "date": "2026-12-20T06:08+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou",
+   "resume": "« Les mots ont un sens, et nous l’avons vu hier au nombre de blessés lors des manifestations », a déclaré le premier ministre. Selon la police israélienne, 45 ont été interpellées et 43 policiers blessés à Tel-Aviv samedi soir.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html",
+     "date": "2026-12-20T09:34+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Israël, des milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+     "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+     "date": "2026-12-19T21:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+     "date": "2026-12-20T00:03+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Cyberattack hits Australia’s Home Affairs Department",
+   "resume": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-20T05:26+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "date": "2026-12-20T05:14+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Cyberattack hits Australia’s Home Affairs Department",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+     "date": "2026-12-20T09:04+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+   "resume": "Le Premier ministre, Gadi Eisenkot, a condamné les violences et appelé l'opposition à se montrer \"responsable\".",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+     "date": "2026-12-19T20:05+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+     "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-20T08:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Israël, une manifestation pro-Netanyahu dégénère avec la police",
+     "url": "https://www.france24.com/fr/moyen-orient/20261219-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-en-affrontements-avec-la-police",
+     "date": "2026-12-19T22:39+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
+   "resume": "",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+     "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
+     "date": "2026-12-20T10:02+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence ». Retrouvez les informations du 13 au 19 décembre.",
+     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+     "date": "2026-12-19T18:48+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-20T07:08+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
+     "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261220-%C3%A0-la-une-la-guerre-en-ukraine-responsable-d-un-d%C3%A9sastre-%C3%A9cologique",
+     "date": "2026-12-20T08:25+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Au Liban, le Hezbollah appelle à une démonstration de force à Beyrouth",
+   "resume": "Le Hezbollah libanais entend démontrer l'étendue de sa base populaire, dimanche, en appelant ses partisans à un rassemblement inédit dans le centre de Beyrouth. Une première depuis le début du bras de fer avec le gouvernement, qui souhaite désarmer le mouvement pro-iranien.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
+     "date": "2026-12-19T13:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Au Liban, le Hezbollah appelle à une démonstration de force à Beyrouth",
+     "url": "https://www.france24.com/fr/moyen-orient/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth",
+     "date": "2026-12-20T02:11+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "EN DIRECT - Au Liban, le Hezbollah appelle ses partisans à manifester dans tout le pays",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
+     "date": "2026-12-20T10:12+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
+   "resume": "Par la voix de son président, la Roumanie accuse Moscou d'être responsable de plusieurs attaques de drones contre trois navires marchands en mer Noire. Nicusor Dan affirme, en réponse, être en lien direct avec l'OTAN.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
+     "date": "2026-12-19T16:39+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-19T21:32+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+     "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+     "date": "2026-12-19T15:10+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "France",
+   "titre": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+   "resume": "Le banquier d’affaires, qui prône l’union de la gauche, a déclaré ne pas vouloir ajouter « une candidature à des candidatures », mais a proposé d’être un « trait d’union » entre la gauche et « les milieux économiques ».",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
+     "date": "2026-12-20T10:18+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+     "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-20T10:09+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Rhetoric vs reality: Israel’s new PR offensive",
+   "resume": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+     "date": "2026-12-19T15:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Rhetoric vs reality: Israel’s new PR offensive",
+     "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+     "date": "2026-12-20T09:08+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "Économie",
+   "titre": "100 défis pour devenir journaliste de sport",
+   "resume": "Une jeune Française est en train de gagner des milliers d’abonnés sur Instagram et sur TikTok. Elle s’appelle Ismahane et elle veut devenir journaliste de sport. Pour réaliser son rêve, elle s'est lancé 100 défis !",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
+     "date": "2026-12-19T12:39+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "100 défis pour devenir journaliste de sport",
+     "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/100-defis-pour-devenir-journaliste-de-sport_8294288.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-20T08:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+   "resume": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host th",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Sydney to host William's environmental Earthshot Prize in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-19T13:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+     "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+     "date": "2026-12-20T03:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Dozens injured at Israel’s biggest protest yet against new government",
+   "resume": "Police say 43 officers injured and 45 people arrested as demonstrators light bonfires and block a highway.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "date": "2026-12-19T22:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Dozens injured at Israel’s biggest protest yet against new government",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+     "date": "2026-12-20T02:13+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-20",
+ "genere_le": "2026-12-20T10:21+00:00",
+ "articles_analyses": 255
+}
