@@ -1,0 +1,349 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Clint Eastwood, symbole de l'oncle Sam protecteur",
+   "resume": "Le cinéaste Clint Eastwood est mort mardi à l'âge de 96 ans. \"Il s'est éteint paisiblement dans son ranch de Carmel, en Californie, au milieu des collines ondoyantes et des chênes, arbousiers et pins centenaires\", a-t-on appris par communiqué.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Clint Eastwood, l’anti-politiquement correct qui aimait brouiller les pistes",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-l-anti-politiquement-correct_6824736_3382.html",
+     "date": "2026-12-23T02:13+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
+     "date": "2026-12-23T02:08+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Clint Eastwood, symbole de l'oncle Sam protecteur",
+     "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/clint-eastwood-symbole-de-l-oncle-sam-protecteur_8314677.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-23T07:56+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Clap de fin pour la légende du cinéma Clint Eastwood",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
+     "date": "2026-12-23T11:05+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre",
+   "resume": "Lors de cette visite, qui constituait la première du dirigeant israélien aux Etats-Unis, les deux hommes ont convenu de s’opposer au développement d’armes chimiques par l’Iran.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html",
+     "date": "2026-12-23T09:05+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Donald Trump est le \"meilleur ami d'Israël\", lance le nouveau Premier ministre israélien Gadi Eisenkot à l'issue de leur première rencontre",
+     "url": "https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-23T05:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le nouveau Premier ministre israélien Gadi Eisenkot rencontre Donald Trump pour un premier échange",
+     "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-22T22:20+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Visite de Gadi Eisenkot aux États-Unis: le Premier ministre israélien qualifie Donald Trump de «meilleur ami d'Israël»",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-visite-de-gadi-eisenkot-aux-%C3%A9tats-unis-le-premier-ministre-isra%C3%A9lien-qualifie-donald-trump-de-meilleur-ami-d-isra%C3%ABl",
+     "date": "2026-12-23T03:35+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky dénonce la \"cruauté insensée\" de l'armée russe, à la veille de l'entrée en vigueur de la trêve de Noël",
+   "resume": "Les bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky dénonce la \"cruauté insensée\" de l'armée russe, à la veille de l'entrée en vigueur de la trêve de Noël",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-23T11:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+     "date": "2026-12-23T09:49+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Ukraine en direct : Zelensky dénonce la \"cruauté insensée\" de l'armée russe à la veille de Noël",
+     "url": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
+     "date": "2026-12-22T23:16+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "EN DIRECT - Ukraine: frappes russes meurtrières et Kiev privée d'électricité à la veille de la trêve de Noël",
+     "url": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+     "date": "2026-12-23T09:22+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
+   "resume": "À la veille de Noël, les partisans du Hezbollah ont bloqué mercredi 23 décembre une vingtaine d'axes à Beyrouth et dans sa banlieue, y compris la route de l'aéroport, dans la mobilisation la plus importante depuis le début de leur contestation contre les autorités. En marge des blocages, l'immense sapin de Noël du centre-ville a été incendié. Le Premier ministre, Nawaf Salam, dénonce des actes qui « sèment les germes",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html",
+     "date": "2026-12-23T09:05+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Liban : la mobilisation du Hezbollah s'intensifie à Beyrouth",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-%C3%A0-beyrouth",
+     "date": "2026-12-23T10:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
+     "url": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
+     "date": "2026-12-23T08:43+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth",
+     "date": "2026-12-23T11:26+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "En Russie, la méfiance avant le début de la trêve de Noël avec l'Ukraine",
+   "resume": "La première des trois trêves négociées entre les armées russes et ukrainiennes doit débuter mercredi soir. Au-delà de l'enjeu militaire, l'accord sert aussi d'outil diplomatique à Vladimir Poutine.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "En Russie, la méfiance avant le début de la trêve de Noël avec l'Ukraine",
+     "url": "https://www.franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-23T10:29+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-frappe-kiev-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+     "date": "2026-12-23T09:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Trêve de Noël en Ukraine par la Russie: «On sait qu'on ne peut pas croire» Moscou",
+     "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261223-tr%C3%AAve-de-no%C3%ABl-en-ukraine-par-la-russie-on-sait-qu-on-ne-peut-pas-croire-moscou",
+     "date": "2026-12-23T07:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "France",
+   "titre": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+   "resume": "Le militant de 23 ans, adjoint au maire de Marseille, a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier 2027.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+     "date": "2026-12-22T21:08+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
+     "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-22T20:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+     "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-22T18:05+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+     "url": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-22T15:23+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "En Serbie, les étudiants désignent Dejan Soskic comme nouveau Premier ministre",
+   "resume": "Après un long processus riche en rebondissements, la Liste étudiante a désigné, dans la nuit du mercredi 23 décembre, Dejan Soskic comme candidat au poste de Premier ministre. Après consultation avec le président et sauf retournement de situation majeur, l’ancien gouverneur de la Banque ​centrale devrait devenir le nouveau chef du gouvernement.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçon de sabotage russe",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
+     "date": "2026-12-23T07:26+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "En Serbie, les étudiants désignent Dejan Soskic comme nouveau Premier ministre",
+     "url": "https://www.courrierinternational.com/article/politique-en-serbie-les-etudiants-designent-dejan-soskic-comme-nouveau-premier-ministre_297663",
+     "date": "2026-12-23T10:59+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "France",
+   "titre": "ÉDITO. David Lisnard : le casting de ses soutiens",
+   "resume": "Entre piliers du macronisme, Sarah Knafo ou encore Patrick Sébastien... Le maire de Cannes et candidat à la présidentielle David Lisnard attire des profils pour le moins hétéroclites.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
+     "date": "2026-12-22T20:36+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "ÉDITO. David Lisnard : le casting de ses soutiens",
+     "url": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-23T10:46+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "resume": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T10:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "date": "2026-12-23T09:22+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Cuba : « Donald Trump continue de caresser l’idée de réussir là où ses prédécesseurs se sont cassé les dents »",
+   "resume": "Les universitaires Thomas Posado et Jean-Baptiste Thomas alertent, dans une tribune au « Monde », sur la multiplication des signaux d’une intervention imminente des Etats-Unis à Cuba.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Cuba : « Donald Trump continue de caresser l’idée de réussir là où ses prédécesseurs se sont cassé les dents »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/23/cuba-donald-trump-continue-de-caresser-l-idee-de-reussir-la-ou-ses-predecesseurs-se-sont-casse-les-dents_6824852_3232.html",
+     "date": "2026-12-23T08:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "Les ambiguïtés de Donald Trump sur Cuba attisent la désinformation",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation",
+     "date": "2026-12-23T06:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Le Pakistan dit avoir bombardé deux sites dans l’est de l’Afghanistan en visant les talibans pakistanais, et fait état de 19 morts",
+   "resume": "Les autorités afghanes ont, de leur côté, fait état de « 12 civils » tués. « La majorité sont des femmes et des enfants », selon le porte-parole adjoint du gouvernement taliban.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Le Pakistan dit avoir bombardé deux sites dans l’est de l’Afghanistan en visant les talibans pakistanais, et fait état de 19 morts",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/islamabad-dit-avoir-bombarde-deux-sites-dans-l-est-de-l-afghanistan-en-visant-les-talibans-pakistanais-et-fait-etat-de-19-morts_6824850_3210.html",
+     "date": "2026-12-23T08:08+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Pakistan launches deadly air raids on Afghanistan",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+     "date": "2026-12-23T07:05+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "France",
+   "titre": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
+   "resume": "Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge », a précisé l’Elysée.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html",
+     "date": "2026-12-23T00:02+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\", affirme la présidence",
+     "url": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-22T21:27+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-23",
+ "genere_le": "2026-12-23T11:45+00:00",
+ "articles_analyses": 290
+}
