@@ -1,0 +1,370 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+   "resume": "Moscou rapporte des centaines d'attaques de drones et d'artillerie après le début du cessez-le-feu, entré en vigueur mercredi soir.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Noël avec des attaques de drones et des tirs d’artillerie",
+     "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+     "date": "2026-12-24T08:24+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-24T10:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
+     "date": "2026-12-24T09:58+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
+     "date": "2026-12-24T09:11+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Catherine Pollard devient la première femme secrétaire générale de l’ONU (par intérim)",
+   "resume": "Ayant échoué à désigner un successeur à António Guterres, le Conseil de sécurité des Nations unies vient de nommer une secrétaire générale par intérim. La Guyanienne Catherine Pollard devient ainsi la première femme à occuper cette fonction depuis la création de l’ONU. “Guyana Times” la met à l’honneur sur sa une ce jeudi 24 décembre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+     "date": "2026-12-23T21:04+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+     "date": "2026-12-23T21:09+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
+     "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+     "date": "2026-12-23T20:38+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Catherine Pollard devient la première femme secrétaire générale de l’ONU (par intérim)",
+     "url": "https://www.courrierinternational.com/une/une-du-jour-catherine-pollard-devient-la-premiere-femme-secretaire-generale-de-l-onu-par-interim_297762",
+     "date": "2026-12-24T10:35+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "La Chine et les Etats-Unis prolongent leur trêve commerciale malgré les tensions",
+   "resume": "Les deux premières puissances économiques mondiales s'étaient entendues en octobre 2025 pour suspendre un certain nombre de surtaxes découlant d'une brève guerre commerciale débutée en avril de la même année.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+     "date": "2026-12-23T22:29+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Chine et les Etats-Unis prolongent leur trêve commerciale malgré les tensions",
+     "url": "https://www.franceinfo.fr/monde/usa/droits-de-douane/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale_8342459.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-24T06:30+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+     "date": "2026-12-23T22:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+     "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+     "date": "2026-12-23T21:13+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
+   "resume": "Au Pérou, au moins 61 personnes sont mortes sur une route des Andes, dans le sud-est du pays, après une violente coulée de boue qui a surpris des automobilistes. Soixante autres personnes sont toujours portées disparues. Les autorités attribuent les puissantes pluies torrentielles à l'origine des évènements à El Niño, phénomène climatique particulièrement fort cette année qui réchauffe anormalement les eaux du Pacifi",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Au Pérou, au moins 61 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+     "date": "2026-12-23T18:50+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le bilan de la coulée de boue dans les Andes, au Pérou, s'alourdit à 61 morts",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-de-la-coulee-de-boue-dans-les-andes-au-perou-s-alourdit-a-61-morts_8342432.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-24T07:08+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-le-bilan-de-la-coul%C3%A9e-de-boue-dans-les-andes-au-p%C3%A9rou-s-alourdit-%C3%A0-61-morts",
+     "date": "2026-12-24T05:21+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
+     "date": "2026-12-24T11:30+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "France",
+   "titre": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
+   "resume": "Pour le président de la République française, l'acteur disparu à l'âge de 96 ans a incarné \"une certaine idée de l'Amérique\".",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Emmanuel Macron et les Français, dix ans d’incompréhension réciproque",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html",
+     "date": "2026-12-23T11:45+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
+     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-24T11:49+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "The complicated politics of Clint Eastwood",
+     "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T22:56+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "resume": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi",
+     "date": "2026-12-23T19:02+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T23:00+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+     "date": "2026-12-24T02:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+   "resume": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans ce pays d'Afrique de l'Est, 42 jours après la sortie de l'hôpital du dernier patient recensé.",
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+     "date": "2026-12-23T21:44+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Kenya declares itself free of Ebola after 42 days with no new cases",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T11:09+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "ONU Info",
+     "titre": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
+     "url": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
+     "date": "2026-12-23T12:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "France",
+   "titre": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
+   "resume": "Les dates de l'élection présidentielle 2027 vont être finalement avancées aux 11 et 25 avril. Une option choisie par le président de la République Emmanuel Macron, après avoir demandé au ministre de l'Intérieur Laurent Nunez de recevoir er les formations politiques pour discuter du calendrier de l'élection présidentielle.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
+     "date": "2026-12-24T04:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+     "date": "2026-12-23T15:11+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
+     "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-23T20:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
+     "url": "https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique",
+     "date": "2026-12-24T08:16+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+   "resume": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Former defence secretary, Sir Ben Wallace , said he has been told he was scheduled to appear in a court in Moscow on Thursday, in what he described as a “desperate” tactic by Russia to try to intimidate its opponents. An email sent to him by a Russian law",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "date": "2026-12-24T11:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Why I find little comfort in the Christmas truce in Ukraine",
+     "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+     "date": "2026-12-24T06:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+     "date": "2026-12-24T05:45+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+   "resume": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T11:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Church vandalised ahead of Christmas in Syria",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+     "date": "2026-12-24T08:22+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+   "resume": "Bill aimed at blocking Beijing’s access to US-manufactured AI tech risks derailing extended agreement. Plus put your tin-foil hats on for the conspiracy theories that ran amok in the US this year Good morning. The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The truce followed a tariff war t",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T04:50+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+     "date": "2026-12-24T10:41+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
+   "resume": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai mais qui suscite les critiques de Jean-Luc Mélenchon.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Noël et Nouvel An : anticiper ses virements pour éviter les mauvaises surprises",
+     "url": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html",
+     "date": "2026-12-23T04:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
+     "date": "2026-12-24T09:24+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-24",
+ "genere_le": "2026-12-24T11:52+00:00",
+ "articles_analyses": 279
+}
