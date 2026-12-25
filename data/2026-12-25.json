@@ -1,0 +1,370 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse l’Ukraine d’avoir violé la trêve de Noël plus de 3 000 fois ; des frappes russes visent plusieurs régions ukrainiennes",
+   "resume": "La trêve de Noël entre la Russie et l’Ukraine doit s’achever vendredi soir, mais les affrontements n’ont jamais complètement cessé. A Kiev et dans sa région l’approvisionnement en électricité « reste difficile » à la suite des frappes russes massives du 23 décembre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse l’Ukraine d’avoir violé la trêve de Noël plus de 3 000 fois ; des frappes russes visent plusieurs régions ukrainiennes",
+     "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-la-russie-accuse-l-ukraine-d-avoir-viole-la-treve-de-noel-plus-de-3-000-fois-des-frappes-russes-visent-plusieurs-regions-ukrainiennes_6823647_3210.html",
+     "date": "2026-12-25T10:09+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Ukraine, la trêve de Noël menacée",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T09:11+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T11:09+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",
+     "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+     "date": "2026-12-25T06:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+   "resume": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau traitement révolutionnaire contre le cancer du pancréas fera son entrée sur le marché \"dès janvier\", a annoncé Emmanuel Macron. Plus de précisions avec Fabrice Barlesi, ",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+     "date": "2026-12-24T16:40+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+     "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-24T19:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+     "date": "2026-12-25T10:33+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+     "date": "2026-12-25T10:15+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "resume": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Affrontements au Bangladesh avant le retour annoncé de l'ex-Première ministre Hasina",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-affrontements-au-bangladesh-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-hasina",
+     "date": "2026-12-25T11:04+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le Bangladesh sous tension avant le retour samedi de l'ex-Première ministre Hasina, condamnée à mort",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace",
+     "date": "2026-12-25T09:34+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T12:46+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+     "date": "2026-12-24T02:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Blizzard et fortes pluies : une tempête gâche les fêtes de Noël aux États-Unis",
+   "resume": "Dans le nord-ouest des États-Unis, une tempête de neige est en train de gâcher les fêtes. Plusieurs centaines de vols ont été annulés, des millions d’Américains ne pourront pas rejoindre leurs familles.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
+     "date": "2026-12-24T15:50+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
+     "url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-24T17:22+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Blizzard et fortes pluies : une tempête gâche les fêtes de Noël aux États-Unis",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-blizzard-et-fortes-pluies-une-temp%C3%AAte-g%C3%A2che-les-f%C3%AAtes-de-no%C3%ABl-aux-%C3%A9tats-unis",
+     "date": "2026-12-25T11:01+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+   "resume": "Faute d'entretien et de réseaux adéquats, les voies d'évacuation des eaux de la capitale de la RDC, Kinshasa, sont généralement bouchées par des immondices.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+     "date": "2026-12-25T09:35+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+     "date": "2026-12-25T05:33+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+     "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T10:24+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+     "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+     "date": "2026-12-25T10:06+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "resume": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfrigérateurs connectés, ce que Téhéran a de nouveau démenti. Analyse d'Anne Corpet, chorniqueuse international France 24.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+     "date": "2026-12-24T14:45+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+     "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-24T18:29+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+     "date": "2026-12-25T10:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Un tour du monde en images des célébrations de Noël",
+   "resume": "De Bethleem, en Cisjordanie occupée, à Lviv (Ukraine), en passant par La Guaira (Venezuela), des chrétiens se sont rassemblés partout dans le monde, jeudi 24 décembre, pour célébrer Noël.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Un tour du monde en images des célébrations de Noël",
+     "url": "https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html",
+     "date": "2026-12-25T10:13+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
+     "date": "2026-12-25T11:26+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
+     "date": "2026-12-25T10:10+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "En images : Inde, Mexique, Russie... Les pères Noël à travers le monde",
+     "url": "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
+     "date": "2026-12-25T05:39+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
+   "resume": "Face aux menaces de Donald Trump d'une possible intervention militaire sur Cuba, Pékin a dénoncé vendredi la politique de Washington et appelé à mettre fin aux sanctions et au blocus visant La Havane. La Chine a réaffirmé son soutien à la souveraineté cubaine.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Donald Trump dit qu’il décidera au cours des « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
+     "date": "2026-12-24T19:39+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
+     "date": "2026-12-25T08:13+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+     "date": "2026-12-25T06:59+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Sénégal : l'Ofnac ouvre une enquête anti-corruption après les propos d'Ousmane Sonko",
+   "resume": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Ofnac, l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre, dans le but de faire passer certaines lois à l'Assemblée nationale, sans pour autant citer la personne qui aurait tenté de le corro",
+   "sources": [
+    {
+     "media": "France 24",
+     "titre": "Sénégal : l'Ofnac ouvre une enquête anti-corruption après les propos d'Ousmane Sonko",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-les-propos-d-ousmane-sonko",
+     "date": "2026-12-25T11:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
+     "url": "https://www.rfi.fr/fr/afrique/20261225-s%C3%A9n%C3%A9gal-ousmane-sonko-r%C3%A9agit-%C3%A0-l-ouverture-de-l-enqu%C3%AAte-anti-corruption-%C3%A0-son-encontre",
+     "date": "2026-12-25T00:15+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
+   "resume": "C'est la touche finale quand on décore son sapin de Noël : placer une étoile à son sommet pour illuminer la pièce et lancer les fêtes de fin d'année. Mais d'où vient cette tradition ?",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Peluches, parapluies, pommeau de douche… À Tokyo, un drôle de sapin de Noël dans une gare",
+     "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/peluches-parapluies-pommeau-de-douche-a-tokyo-un-drole-de-sapin-de-noel-dans-une-gare_8314443.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T06:10+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
+     "date": "2026-12-25T10:01+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "resume": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T09:57+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Pope Leo XIV calls for peace around the world at Christmas mass",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+     "date": "2026-12-25T08:49+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "A Ukrainian soldier prays for peace on Christmas",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+     "date": "2026-12-25T05:47+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "resume": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T13:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Peru landslide death toll climbs to 64 as rescue operations continue",
+     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+     "date": "2026-12-25T06:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-25",
+ "genere_le": "2026-12-25T11:44+00:00",
+ "articles_analyses": 247
+}
