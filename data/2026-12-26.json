@@ -1,0 +1,370 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée",
+   "resume": "L’armée tchadienne a communiqué un très lourd bilan après un assaut mené par le groupe djihadiste dans la province du Lac, jeudi 24 décembre. Boko Haram a multiplié ses offensives dans cette zone frontalière du Niger, du Nigeria et du Cameroun ces derniers mois.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+     "date": "2026-12-26T00:01+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
+     "date": "2026-12-25T15:54+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+     "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-26T07:37+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Tchad : au moins 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
+     "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
+     "date": "2026-12-26T07:31+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "International",
+   "titre": "Des glissements de terrain causés par El Niño font au moins 17 morts en Équateur",
+   "resume": "Au moins 17 personnes ont été tuées dans des glissements de terrain provoqués par de fortes pluies dans le nord de l'Équateur. Le pays est confronté à d'importantes inondations et subit de plein fouet les effets du phénomène El Niño, qui provoque des événements climatiques extrêmes.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
+     "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+     "date": "2026-12-25T23:04+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Inondations : au moins 115 morts à Kinshasa",
+     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/inondations-au-moins-115-morts-a-kinshasa_8344694.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-26T07:00+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
+     "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T20:18+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Des glissements de terrain causés par El Niño font au moins 17 morts en Équateur",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
+     "date": "2026-12-26T08:48+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+   "resume": "La destruction par l’armée de l’air finlandaise, le 23 décembre, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+     "date": "2026-12-25T19:45+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Finlande : l'engin volant abattu en plein cœur du pays serait un missile de croisière russe",
+     "url": "https://www.franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-26T07:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T17:27+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
+     "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261226-%C3%A0-la-une-en-ukraine-et-en-finlande-ne-pas-c%C3%A9der-%C3%A0-la-panique",
+     "date": "2026-12-26T09:45+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
+   "resume": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins un mort, ainsi qu'un mort à Zaporijjia. Par ces frappes, Moscou semble enterrer définitivement les appels à prolonger le cessez-le-feu de Noël, selon les autorités ukrainiennes.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
+     "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+     "date": "2026-12-26T05:25+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus",
+     "date": "2026-12-26T10:11+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
+     "date": "2026-12-26T08:56+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "🔴 Ukraine en direct : Kiev ciblée par des missiles balistiques russes après la fin de la trêve de Noël",
+     "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
+     "date": "2026-12-26T08:17+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+   "resume": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+     "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-26T11:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
+     "date": "2026-12-26T09:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+     "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+     "date": "2026-12-26T04:01+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "Chad says 56 soldiers killed in Boko Haram attack",
+   "resume": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T08:34+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "date": "2026-12-26T07:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Chad says 56 soldiers killed in Boko Haram attack",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "date": "2026-12-26T09:08+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces",
+   "resume": "La Chine et les États-Unis prolongent leur trêve commerciale, mais maintiennent leur bras de fer autour des puces électroniques. Vendredi 25 décembre, Pékin a promis des « mesures de rétorsion » si Washington restreignait davantage les exportations de semi-conducteurs vers la Chine. Le gouvernement chinois met en garde contre un « chaos » international.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+     "date": "2026-12-25T14:43+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+     "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-25T16:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+     "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-25T16:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+     "date": "2026-12-26T02:27+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+   "resume": "Ce 25 décembre 2026, François Hollande a partagé, sur le réseau social X, une vidéo réalisée grâce à l'intelligence artificielle directement inspirée du film Retour vers le futur. Dans ce clip publié dans la nuit du 24 au 25 décembre par un mystérieux compte baptisé « Un meilleur futur », l'ancien président se met en scène… face à lui-même, dix ans plus tôt. L'entourage de François Hollande assure à la chaîne BFMTV q",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html",
+     "date": "2026-12-25T13:33+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-25T14:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+     "url": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
+     "date": "2026-12-25T21:06+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Why are tensions high between the US and Cuba right now?",
+   "resume": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "sources": [
+    {
+     "media": "RFI",
+     "titre": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
+     "date": "2026-12-25T16:48+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T14:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "US warship spotted near Cuba as military tensions escalate",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+     "date": "2026-12-26T05:16+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+   "resume": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de l'ex-Première ministre renversée.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+     "date": "2026-12-26T10:36+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+     "date": "2026-12-26T10:53+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
+   "resume": "Le bilan de la coulée de boue au Pérou, liée au phénomène climatique El Niño, est monté à 73 morts contre 61 auparavant, a indiqué vendredi une autorité municipale.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+     "date": "2026-12-25T19:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
+     "date": "2026-12-26T10:14+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Le Paraguay frappé par des intempéries meurtrières liées à El Niño",
+   "resume": "Au Paraguay, les intempéries ont fait au moins 28 morts depuis le 8 décembre. Une violente tempête ce jour-là, avec des vents atteignant les 120 km/h, a été suivie d'inondations causées par le débordement des rivières.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+     "date": "2026-12-25T17:20+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Le Paraguay frappé par des intempéries meurtrières liées à El Niño",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-paraguay-frapp%C3%A9-par-des-intemp%C3%A9ries-meurtri%C3%A8res-li%C3%A9es-%C3%A0-el-ni%C3%B1o",
+     "date": "2026-12-26T10:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-26",
+ "genere_le": "2026-12-26T11:13+00:00",
+ "articles_analyses": 224
+}
