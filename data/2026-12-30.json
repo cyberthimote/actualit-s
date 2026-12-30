@@ -1,0 +1,314 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "Cuba : A l'ONU, les États-Unis sur le banc des accusés",
+   "resume": "Après les frappes menées contre Cuba le 28 décembre 2026, les États-Unis apparaissent particulièrement isolés sur la scène internationale. Alors que la quasi-totalité des pays ont dénoncé l'attaque américaine, le Conseil de sécurité de l'ONU s'est transformé en tribunal ce 29 décembre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
+     "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+     "date": "2026-12-30T05:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Cuba : A l'ONU, les États-Unis sur le banc des accusés",
+     "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/cuba-a-l-onu-les-etats-unis-sur-le-banc-des-accuses_8349524.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-30T07:06+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+     "date": "2026-12-30T10:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+     "date": "2026-12-30T02:52+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "France",
+   "titre": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+   "resume": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+     "date": "2026-12-30T07:30+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-30T11:52+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
+     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+     "date": "2026-12-30T07:28+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
+     "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque",
+     "date": "2026-12-30T08:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+   "resume": "L'ex-chef d'état-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés, mardi, au Congo-Brazzaville, rapporte l'Agence France-Presse. Selon un de leurs avocats, ils auraient bénéficié d'une grâce présidentielle.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition, graciées par le président, Denis Sassou Nguesso",
+     "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
+     "date": "2026-12-30T01:14+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+     "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+     "date": "2026-12-30T01:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+     "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
+     "date": "2026-12-29T20:22+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Pourquoi le changement climatique bouleverse l'humanité?",
+   "resume": "De la hausse des prix de l'alimentation à la disparition de certains paysages, la crise climatique affecte nos modes de vie, quand elle ne nous tue pas.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-29T15:45+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Pourquoi le changement climatique bouleverse l'humanité?",
+     "url": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261230-pourquoi-le-changement-climatique-bouleverse-l-humanit%C3%A9",
+     "date": "2026-12-30T11:21+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "resume": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Adoption rights campaigner Philomena Lee dies",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T09:54+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+     "date": "2026-12-30T11:08+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
+   "resume": "Dix personnes ont été tuées et 27 autres blessées mercredi dans une frappe ukrainienne dans la région de Koursk, en Russie, selon les autorités locales.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-30T10:56+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+     "date": "2026-12-30T10:26+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
+     "date": "2026-12-30T04:55+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
+   "resume": "Selon les services de renseignements sud-coréens, la Corée du Nord a constitué le \"plus important butin en cryptomonnaies jamais obtenu\". Séoul redoute des attaques à venir à un niveau \"industriel\".",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+     "date": "2026-12-30T05:04+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
+     "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-coree-du-nord-accusee-d-avoir-vole-sept-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_8319867.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-30T10:12+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "À Miami, une diaspora cubaine tiraillée après les frappes américaines sur La Havane",
+   "resume": "Les frappes américaines contre un chantier naval de La Havane, lundi, ont marqué la première intervention militaire directe des États-Unis à Cuba depuis le débarquement raté de la baie des Cochons en 1961. À Miami, la diaspora espère un changement de régime dans l'île, mais s'inquiéte pour ses proches et se divise sur l'approche pour y parvenir.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "REPORTAGE. \"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-30T08:17+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "À Miami, une diaspora cubaine tiraillée après les frappes américaines sur La Havane",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-%C3%A0-miami-une-diaspora-cubaine-tiraill%C3%A9e-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
+     "date": "2026-12-30T09:53+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+   "resume": "La police et le parquet ont ouvert mardi une enquête contre un habitant de l'immeuble soupçonné d'avoir provoqué une explosion.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
+     "url": "https://www.lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html",
+     "date": "2026-12-30T09:02+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2026-12-30T09:50+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
+   "resume": "Le long-métrage de Nathan Fielder et Lance Oppenheim, qui sort au cinéma le 30 décembre en France, entretient le flou sur ce qui pouvait réellement être reproché à la fondatrice de la start-up médicale, en prison depuis 2023. Ses condamnations par la justice ne laissent pourtant aucun doute sur sa culpabilité.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html",
+     "date": "2026-12-30T09:00+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "“You Can See Everything”, le documentaire sur Elizabeth Holmes qui vous rendra parano",
+     "url": "https://www.courrierinternational.com/article/cinema-you-can-see-everything-le-documentaire-sur-elizabeth-holmes-qui-vous-rendra-parano_293887",
+     "date": "2026-12-30T04:17+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+   "resume": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T02:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+     "date": "2026-12-30T09:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Dune to show in China after premiere cancelled over Dalai Lama row",
+   "resume": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+     "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+     "date": "2026-12-30T05:40+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Dune to show in China after premiere cancelled over Dalai Lama row",
+     "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+     "date": "2026-12-30T08:07+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-30",
+ "genere_le": "2026-12-30T12:10+00:00",
+ "articles_analyses": 260
+}
