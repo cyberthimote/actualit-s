@@ -1,0 +1,335 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "France",
+   "titre": "Emmanuel Macron : ses derniers vœux aux Français",
+   "resume": "Emmanuel Macron a présenté ses dixième et derniers vœux ce jeudi 31 décembre 2026 dans un contexte particulier : le président ne sera plus au pouvoir dans quelques mois. Que retenir de cette allocution ?",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+     "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+     "date": "2026-12-31T23:41+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "VIDÉO | Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
+     "url": "https://www.lemonde.fr/politique/video/2026/12/31/video-v-ux-d-emmanuel-macron-les-principaux-extraits-de-son-allocution_6827017_823448.html",
+     "date": "2026-12-31T20:45+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
+     "date": "2026-12-31T20:07+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+     "date": "2026-12-31T05:00+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "Géopolitique",
+   "titre": "Ukraine : l’ONU appelle à respecter la trêve du Nouvel An",
+   "resume": "À l’occasion de la trêve du Nouvel An entrée en vigueur dans la nuit de mercredi à jeudi, le chef des droits de l’homme de l’ONU, Volker Türk, a appelé la Russie et l’Ukraine à respecter pleinement le cessez-le-feu afin d’offrir un répit indispensable aux populations civiles, durement éprouvées par près de cinq années de guerre.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+     "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+     "date": "2027-01-01T10:19+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
+     "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+     "date": "2026-12-31T18:20+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-31T20:07+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-01T10:23+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
+   "resume": "Dans la foulée d'une nuit chargée d'émotion à Crans-Montana, où familles et victimes de l'incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, une cérémonie officielle rend hommage aux victimes vendredi dans une commune voisine de la station de ski suisse.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "A Crans-Montana, un an après le drame, une cérémonie officielle organisée pour rendre hommage aux victimes : « Vous avez droit à la justice »",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html",
+     "date": "2027-01-01T06:50+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "REPORTAGE. \"Ça nous paraîtrait étrange d'aller en boîte de nuit\" : à Crans-Montana, un réveillon entre festivités et recueillement, un an après l'incendie meurtrier",
+     "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-01T09:22+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
+     "date": "2027-01-01T10:37+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Un an après Crans-Montana, les cicatrices à vif des survivants de l’incendie",
+     "url": "https://www.courrierinternational.com/article/suisse-un-an-apres-crans-montana-les-cicatrices-a-vif-des-survivants-de-l-incendie_298752",
+     "date": "2027-01-01T04:31+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+   "resume": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+     "date": "2027-01-01T08:10+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
+     "date": "2027-01-01T12:47+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
+     "date": "2027-01-01T10:08+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+   "resume": "Dans un message publié par les médias d'Etat jeudi, l'ancien dirigeant de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\".",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+     "date": "2027-01-01T08:58+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-01T10:06+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cuba \"surmontera tous les obstacles\" : Raul Castro sort de son silence après l'attaque américaine",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
+     "date": "2027-01-01T08:35+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "Économie",
+   "titre": "Ce qui change le 1er janvier pour le budget des ménages",
+   "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Ce qui change le 1er janvier pour le budget des ménages",
+     "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+     "date": "2027-01-01T06:16+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+     "url": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2026-12-31T13:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "CAN 2027 : pourquoi le mois de janvier s'annonce décisif pour la CAF et Patrice Motsepe",
+     "url": "https://www.france24.com/fr/sports/20270101-can-2027-pourquoi-janvier-decisif-caf-motsepe",
+     "date": "2027-01-01T12:40+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+   "resume": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+     "date": "2027-01-01T12:26+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "Royaume-Uni: le gouvernement interdit la vente de tabac aux personnes nées après 2009, une mesure inédite",
+     "url": "https://www.rfi.fr/fr/europe/20270101-royaume-uni-le-gouvernement-interdit-la-vente-de-tabac-aux-personnes-n%C3%A9es-apr%C3%A8s-2009-une-mesure-in%C3%A9dite",
+     "date": "2027-01-01T12:20+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "resume": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T11:53+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "date": "2026-12-31T14:46+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "In pictures: World rings in new year with spectacular celebrations",
+   "resume": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "In pictures: World rings in new year with spectacular celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T11:47+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Who did New Year best? The world welcomes 2027",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+     "date": "2027-01-01T11:37+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+   "resume": "Les secouristes indiens s'activaient vendredi à rechercher des survivants dans un village au Cachemire indien, cinq jours après l'avalanche.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+     "date": "2026-12-31T11:46+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cachemire-indien-au-moins-60-personnes-auraient-p%C3%A9ri-dans-une-avalanche",
+     "date": "2027-01-01T11:30+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
+   "resume": "Des exploits, des records et des larmes : retour en images sur les temps forts qui ont fait vibrer le sport en 2026.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "\"La France est toujours plus forte lorsqu'elle croit en elle-même\" : Emmanuel Macron publie une vidéo rétrospective de l'année 2026",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2026-12-31T11:41+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
+     "url": "https://www.france24.com/fr/%C3%A9missions/sports/20270101-r%C3%A9trospective-2026-les-meilleurs-moments-de-sport-de-l-ann%C3%A9e",
+     "date": "2027-01-01T11:08+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "International",
+   "titre": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T11:03+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Israeli attacks in Gaza kill 15, including two children",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+     "date": "2027-01-01T08:36+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2027-01-01",
+ "genere_le": "2027-01-01T13:06+00:00",
+ "articles_analyses": 286
+}
