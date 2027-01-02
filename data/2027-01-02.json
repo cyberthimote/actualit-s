@@ -1,0 +1,356 @@
+{
+ "mode": "revue",
+ "items": [
+  {
+   "id": "s1",
+   "rubrique": "International",
+   "titre": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+   "resume": "Les États-Unis et Israël ont lancé samedi une nouvelle série de bombardements d’envergure contre l’Iran. Téhéran a riposté en visant plusieurs pays de la région et promis de \"mettre à genoux\" ses ennemis. Récit d’Olivier Faissolle.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+     "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+     "date": "2027-01-02T05:54+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-02T10:14+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-apr%C3%A8s-une-nouvelle-offensive-des-%C3%A9tats-unis-et-d-isra%C3%ABl",
+     "date": "2027-01-02T09:57+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Courrier international",
+     "titre": "Les États-Unis et Israël lancent une attaque conjointe contre l’Iran, “ravivant une guerre coûteuse”",
+     "url": "https://www.courrierinternational.com/article/moyen-orient-les-etats-unis-et-israel-lancent-une-attaque-conjointe-contre-l-iran-ravivant-une-guerre-couteuse_299247",
+     "date": "2027-01-02T04:37+00:00",
+     "acces": "mixte"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rubrique": "Environnement et sciences",
+   "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+   "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+     "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+     "date": "2027-01-02T07:12+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "La circulation des trains perturbée dans quasiment toutes les régions et des foyers privés d'électricité, en raison de la tempête Eric",
+     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
+     "date": "2027-01-01T18:33+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Tempête Éric : 350 000 foyers toujours privés d'électricité",
+     "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange",
+     "date": "2027-01-02T08:19+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Tempête Éric en France: la vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
+     "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+     "date": "2027-01-01T18:28+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rubrique": "International",
+   "titre": "Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei",
+   "resume": "Israël a confirmé samedi avoir visé le guide suprême iranien Mojtaba Khamenei dans le cadre de l’offensive menée conjointement avec les États-Unis. Aucune information n’a pour l’heure été communiquée sur son état de santé. Déjà blessé lors des frappes de février 2026, le guide suprême dirige un pays où les Gardiens de la révolution occupent une place centrale dans l’exercice du pouvoir. Analyse de Mariam Pirzadeh, ré",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-02T11:24+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-02T10:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-en-iran-isra%C3%ABl-confirme-avoir-vis%C3%A9-mojtaba-khamenei",
+     "date": "2027-01-02T11:28+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+     "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+     "date": "2027-01-02T07:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rubrique": "International",
+   "titre": "US and Israel launch fresh attacks on Iran",
+   "resume": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+   "sources": [
+    {
+     "media": "BBC News",
+     "titre": "US and Israel launch fresh attacks on Iran",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T11:15+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+     "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+     "date": "2027-01-02T03:52+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "date": "2027-01-02T11:25+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "The Guardian",
+     "titre": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "date": "2027-01-02T09:56+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rubrique": "International",
+   "titre": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
+   "resume": "La trêve du Nouvel An entre Moscou et Kiev a pris fin vendredi soir, les deux camps s'accusant mutuellement de violations du cessez-le-feu le long de la ligne de front. Kiev fait état d'au moins 16 civils tués et de 44 blessés pendant cette trêve.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
+     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
+     "date": "2027-01-02T09:40+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "France 24",
+     "titre": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+     "date": "2027-01-02T09:59+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "RFI",
+     "titre": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
+     "url": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
+     "date": "2027-01-02T08:39+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rubrique": "International",
+   "titre": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+   "resume": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-02T11:36+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
+     "date": "2027-01-02T10:55+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
+     "date": "2027-01-02T10:45+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "L’Irak touché par l’escalade régionale après les frappes israélo-américaines sur l’Iran",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-irak-touch%C3%A9-par-l-escalade-r%C3%A9gionale-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran",
+     "date": "2027-01-02T09:51+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rubrique": "International",
+   "titre": "Frappes sur l’Iran : les États-Unis utilisent la “mère de toutes les bombes”",
+   "resume": "Les États-Unis affirment avoir utilisé la bombe surnommée “la mère de toutes les bombes” lors des nouvelles frappes israélo-américaines contre l’Iran, samedi 2 janvier. Cette arme conventionnelle n’avait jusque-là été utilisée qu’une seule fois au combat, en 2017. #franceinfo",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Frappes sur l’Iran : les États-Unis utilisent la “mère de toutes les bombes”",
+     "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-sur-l-iran-les-etats-unis-utilisent-la-mere-de-toutes-les-bombes_8353484.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-02T11:27+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "GBU-43/B : qu'est-ce que la \"mère de toutes les bombes\" utilisée en Iran ?",
+     "url": "https://www.france24.com/fr/moyen-orient/20270102-gbu-43-mere-toutes-bombes-utilisee-trump-frapper-iran",
+     "date": "2027-01-02T10:42+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "L'Iran massivement bombardé par les États-Unis et Israël",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-massivement-bombard%C3%A9-par-les-%C3%A9tats-unis-et-isra%C3%ABl",
+     "date": "2027-01-02T09:53+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rubrique": "International",
+   "titre": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+   "resume": "Donald Trump s’efforce de présenter l’offensive contre l’Iran comme un \"acte de légitime défense\". Dans un réquisitoire contre le régime iranien, le président américain accuse Téhéran de préparer des attentats contre lui-même et des membres du Congrès, ainsi que de développer des armes chimiques et nucléaires. Des accusations qui n’ont pas été vérifiées de manière indépendante. Correspondance de Matthieu Mabin.",
+   "sources": [
+    {
+     "media": "franceinfo",
+     "titre": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
+     "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-01T16:31+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "France 24",
+     "titre": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+     "date": "2027-01-02T09:56+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rubrique": "International",
+   "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "resume": "Il s'agit d'une mesure de \"précaution\", a fait savoir vendredi le ministère des Affaires étrangères britannique.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+     "date": "2027-01-01T20:33+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+     "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-%5Bmonde%5D",
+     "date": "2027-01-02T09:37+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rubrique": "International",
+   "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+   "resume": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez les derniers développements après ces attaques.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+     "date": "2027-01-02T09:20+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "RFI",
+     "titre": "DIRECT - Iran: des frappes «de grande ampleur» sur le site d'enrichissement d'uranium de Natanz, dit Israël",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+     "date": "2027-01-01T23:01+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "rubrique": "International",
+   "titre": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "resume": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic Republican",
+   "sources": [
+    {
+     "media": "The Guardian",
+     "titre": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "date": "2027-01-02T09:01+00:00",
+     "acces": "libre"
+    },
+    {
+     "media": "Al Jazeera",
+     "titre": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+     "date": "2027-01-02T08:32+00:00",
+     "acces": "libre"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "rubrique": "France",
+   "titre": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
+   "resume": "Emmanuel Macron a présenté ses dixièmes et derniers vœux en tant que président de la République, jeudi 31 décembre. Cette allocution, lors de laquelle il fait le bilan de ses deux mandats, a fait réagir ses détracteurs politiques.",
+   "sources": [
+    {
+     "media": "Le Monde",
+     "titre": "Les échecs du double quinquennat d’Emmanuel Macron",
+     "url": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html",
+     "date": "2027-01-01T16:31+00:00",
+     "acces": "mixte"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/les-derniers-v-ux-d-emmanuel-macron-font-reagir-la-classe-politique_8352734.html#xtor=RSS-3-%5Bpolitique%5D",
+     "date": "2027-01-01T20:00+00:00",
+     "acces": "libre"
+    }
+   ]
+  }
+ ],
+ "date": "2027-01-02",
+ "genere_le": "2027-01-02T11:42+00:00",
+ "articles_analyses": 229
+}
